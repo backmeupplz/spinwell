@@ -1,0 +1,1 @@
+Spinwell artık büyük ekranlarda kendini evinde hissediyor. iPad'de, tabletlerde ve açılmış katlanabilir telefonlarda bir kenar çubuğu veya gezinme rayı var; albüm sayfaları ve tam oynatıcı ek genişliği kullanıyor, yatay modda oynatıcı iki sütuna ayrılıyor. iPad'de boşluk tuşu çalmayı başlatır ve duraklatır, ⌘← ile ⌘→ şarkı değiştirir.

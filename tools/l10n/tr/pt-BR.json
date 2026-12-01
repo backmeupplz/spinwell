@@ -168,7 +168,7 @@
   "label_original": "Original",
   "action_sign_out": "Sair",
   "title_sign_out_confirm": "Sair da conta?",
-  "msg_sign_out_confirm": "Seus downloads ficam neste celular e voltam quando você entrar na mesma conta.",
+  "msg_sign_out_confirm": "Seus downloads ficam neste dispositivo e voltam quando você entrar na mesma conta.",
   "action_remove_all": "Remover tudo",
   "title_remove_all_downloads": "Remover todos os downloads?",
   "msg_remove_all_downloads": "Isso libera %s. Você pode baixar as músicas de novo quando quiser.",
@@ -194,7 +194,7 @@
   "info_resume": "Se havia música tocando quando o app foi fechado, ela volta a tocar assim que você abre o app. Quando está desativado, o player abre de onde você parou, em pausa, e um toque continua.",
   "info_offline_mode": "Usa apenas o que foi baixado e nunca contata o servidor. O app também muda para este modo sozinho sempre que seu servidor não pode ser acessado, por exemplo quando o Tailscale está desligado.",
   "info_scrobble": "Conta ao seu servidor o que você ouve, para que Tocadas recentemente e Mais tocados fiquem corretos e as contagens de reproduções aumentem. As reproduções feitas offline são enviadas quando você voltar a ficar online.",
-  "info_cache": "Capas de álbuns e páginas da biblioteca guardadas no seu celular para que as telas abram na hora e você possa navegar offline. Limpar é seguro; ele se enche de novo conforme você navega.",
+  "info_cache": "Capas de álbuns e páginas da biblioteca guardadas no seu dispositivo para que as telas abram na hora e você possa navegar offline. Limpar é seguro; ele se enche de novo conforme você navega.",
   "info_downloads": "Músicas salvas para ouvir offline. Removê-las libera o espaço; você pode baixá-las de novo quando quiser.",
   "info_about": "O Spinwell é um player gratuito e de código aberto para o seu próprio servidor Navidrome ou OpenSubsonic. Sem anúncios, sem análises de uso.",
   "action_repeat": "Repetir",
@@ -204,7 +204,7 @@
   "err_needs_https": "Este servidor exige uma conexão segura.",
   "err_no_downloaded_next": "Não foi possível acessar o servidor, e a próxima música não está baixada.",
   "err_play_short": "Não foi possível tocar esta música",
-  "err_play_stream": "O servidor não enviou um áudio que este telefone consiga tocar.",
+  "err_play_stream": "O servidor não enviou um áudio que este dispositivo consiga tocar.",
   "err_play_local": "Não é possível abrir o arquivo baixado.",
   "label_title": "Título",
   "label_duration": "Duração",
@@ -213,5 +213,6 @@
   "title_remove_downloads_confirm": "Remover downloads?",
   "label_version": "Versão",
   "label_source_code": "Código-fonte",
-  "fmt_free_space": "%s livres neste iPhone"
+  "fmt_free_space": "%s livres neste dispositivo",
+"a11y_play_pause": "Reproduzir ou pausar"
 }

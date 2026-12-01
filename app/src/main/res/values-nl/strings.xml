@@ -164,7 +164,7 @@
     <string name="label_original">Origineel</string>
     <string name="action_sign_out">Uitloggen</string>
     <string name="title_sign_out_confirm">Uitloggen?</string>
-    <string name="msg_sign_out_confirm">Je downloads blijven op deze telefoon staan en zijn er weer als je inlogt met hetzelfde account.</string>
+    <string name="msg_sign_out_confirm">Je downloads blijven op dit apparaat staan en zijn er weer als je inlogt met hetzelfde account.</string>
     <string name="action_remove_all">Alles verwijderen</string>
     <string name="title_remove_all_downloads">Alle downloads verwijderen?</string>
     <string name="msg_remove_all_downloads">Dit maakt %s vrij. Je kunt nummers altijd opnieuw downloaden.</string>
@@ -190,12 +190,12 @@
     <string name="info_resume">Als er muziek speelde toen je de app sloot, begint die meteen weer als je de app opent. Als dit uit staat, opent de speler waar je was gebleven, gepauzeerd, zodat één tik genoeg is om verder te luisteren.</string>
     <string name="info_offline_mode">Gebruik alleen wat is gedownload en maak nooit contact met de server. De app schakelt hier ook zelf naartoe als je server niet bereikbaar is, bijvoorbeeld wanneer Tailscale uit staat.</string>
     <string name="info_scrobble">Laat je server weten waar je naar luistert, zodat Recent afgespeeld en Meest afgespeeld kloppen en de afspeeltellers oplopen. Offline afgespeelde nummers worden verstuurd zodra je weer online bent.</string>
-    <string name="info_cache">Albumcovers en bibliotheekpagina\'s die op je telefoon worden bewaard, zodat schermen direct openen en je ook offline kunt bladeren. Je kunt de cache veilig wissen; hij vult zich weer terwijl je bladert.</string>
+    <string name="info_cache">Albumcovers en bibliotheekpagina\'s die op je apparaat worden bewaard, zodat schermen direct openen en je ook offline kunt bladeren. Je kunt de cache veilig wissen; hij vult zich weer terwijl je bladert.</string>
     <string name="info_downloads">Nummers die zijn opgeslagen om offline te luisteren. Als je ze verwijdert, komt de ruimte vrij; je kunt ze altijd opnieuw downloaden.</string>
     <string name="info_about">Spinwell is een gratis, opensourcespeler voor je eigen Navidrome- of OpenSubsonic-server. Geen advertenties, geen analytics.</string>
     <string name="action_repeat">Herhalen</string>
     <string name="err_no_downloaded_next">Kan de server niet bereiken en het volgende nummer is niet gedownload.</string>
     <string name="err_play_short">Kan dit nummer niet afspelen</string>
-    <string name="err_play_stream">De server stuurde geen audio die deze telefoon kan afspelen.</string>
+    <string name="err_play_stream">De server stuurde geen audio die dit apparaat kan afspelen.</string>
     <string name="err_play_local">Het gedownloade bestand kan niet worden geopend.</string>
 </resources>

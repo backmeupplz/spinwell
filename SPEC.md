@@ -9,7 +9,7 @@ whose project layout, cover cache and download design we reuse.
   Compose BOM + material3 + activity-compose + navigation-compose (or hand-rolled nav), media3-exoplayer +
   media3-session. Nothing else (no Coil, no Retrofit, no Room, no kotlinx-serialization: `org.json` + `HttpURLConnection`
   are enough). R8 on for release.
-- iOS: bundle `com.borodutch.spinwell`, team `ACWP4F58HZ`, iOS 26.1+, iPhone only, Swift 5 mode, no packages.
+- iOS: bundle `com.borodutch.spinwell`, team `ACWP4F58HZ`, iOS 26.1+, universal (iPhone, iPad, iPhone Duo), Swift 5 mode, no packages.
   Project file like ABS+ (`PBXFileSystemSynchronizedRootGroup`, so new files need no pbxproj edits). Info.plist:
   `UIBackgroundModes = [audio]`, `NSAllowsArbitraryLoads = true` (home servers are often plain http on the LAN).
 - English only for now. Dark theme only (music app; art carries the color).
@@ -120,10 +120,10 @@ whose project layout, cover cache and download design we reuse.
 
 ## Screens
 
-Bottom navigation with 4 tabs: **Home**, **Library**, **Search**, **Downloads**. The mini player floats above the tab bar
-on every screen. Settings open from a gear on Home.
+Bottom navigation with 4 tabs: **Home**, **Library**, **Search**, **Downloads** (a rail or sidebar on a wide window, see
+"Tablets, foldables, iPad"). The mini player floats above the tab bar on every screen. Settings open from a gear on Home.
 
-- **Sign in:** app name + glyph, fields Server (placeholder `https://music.example.ts.net`), Username, Password
+- **Sign in:** app name + glyph, fields (a column of at most 480 dp / pt) Server (placeholder `https://music.example.ts.net`), Username, Password
   (masked), Sign in button with progress; clear error text (unreachable / wrong password / not a Subsonic server).
   Under Server, "Find servers on this network" sends an unauthenticated `ping` to every address of the phone's Wi-Fi /24 on
   ports 4533 (Navidrome), 4040 (Subsonic/Airsonic) and 4747 (gonic), 128 at a time with ~1 s timeouts (Navidrome doesn't
@@ -138,7 +138,7 @@ on every screen. Settings open from a gear on Home.
   (`frequent`), Favorite albums (`starred`), Rediscover (`random`, size 20). Shelves with nothing are hidden. Pull to refresh.
 - **Library:** segmented chips Artists · Albums · Playlists · Songs · Favorites.
   Artists: A–Z index list with artist image circles + album count, with a fast-scroll letter rail.
-  Albums: grid of ~100 dp+ cards, 3 across on Android and 2 on iPhone (sort menu: name / artist / recently added / year / most played), paged 60 at a time.
+  Albums: grid of ~100 dp+ cards, 3 across on Android and 2 on iPhone (more on a wide window) (sort menu: name / artist / recently added / year / most played), paged 60 at a time.
   Playlists: list with cover + song count + duration. Songs: `search3` with empty query paged.
   Favorites: starred artists, albums and songs. **Songs, Favorites' songs, Downloads, search song results and every
   album/playlist/artist page have Play and Shuffle.**
@@ -258,16 +258,36 @@ on every screen. Settings open from a gear on Home.
 - Performance: no work on the main thread beyond layout; lazy lists everywhere; covers decoded at display size;
   first frame on launch from cache with no spinner. Target cold start < 500 ms on the OnePlus 8 and 60/120 fps scrolling.
 
-## Tablets (Android, 7" and 10")
+## Tablets, foldables, iPad
 
-On a tablet (smallest width 600 dp or more, in either orientation; a phone turned sideways stays a phone) the phone layouts stay as they are and the screens adapt:
+Layouts follow the window, never the device: a narrow split-screen window or a folded phone gets the phone layout, a resize or a fold
+switches layouts while the app runs and keeps the open page, the full player, scroll positions and playback.
+
+**Android.** On a wide window (smallest width 600 dp or more, in either orientation: a tablet or an unfolded foldable; a phone
+turned sideways stays a phone) the phone layouts stay as they are and the screens adapt. The activity handles size, density,
+orientation and keyboard changes itself, so a fold or rotation never recreates it. No orientation lock; resizable and multi-window.
+- **Navigation:** the four tabs move from the bottom bar to an 80 dp rail on the start edge; the mini player sits beside it.
 - **Lists** (Library tabs, Search, Downloads, Settings, queue and lyrics sheets) sit in a centered column of at most 640 dp
   (720 dp for the Library, 1040 dp in landscape); the Library's album grid goes from 100 dp to 140 dp cells.
 - **Album and playlist pages:** a centered 640 dp column with a larger cover in portrait; from 720 dp wide in landscape
   the cover, title and buttons stay on the left and the tracks scroll in a rounded card on the right.
 - **Full player:** the cover and controls form a column of at most 680 dp, centered, in portrait; in landscape the cover is on
   the left half and title, seek bar and controls on the right half, vertically centered.
-- Home, the mini player and the tab bar use the full width.
+- Home uses the full width; the mini player spans the width beside the rail.
+- Swipe actions on rows (download a song, remove from the queue) run only for a real swipe: a fold or resize never triggers them.
+
+**iOS** (universal: iPhone in portrait, iPad in every orientation with multitasking, iPhone Duo on both displays). Wide means the
+view's own width is 700 pt or more (iPad, iPhone Duo inner display), measured with geometry, never the idiom or the screen.
+- **Navigation:** the tab view is sidebar-adaptable: a tab bar on top that opens into a sidebar on iPad (iPhone keeps the bottom
+  bar, iPhone Duo the system's column beside the status pill). The mini player stays the tab view's bottom accessory.
+- **Lists** (Library, Search, Downloads, Settings, Favorites) keep a centered readable column (720 pt, 900 pt for Search,
+  1040 pt for the Library) and still scroll edge to edge; the album grid has adaptive columns of 136 pt or more (two on any iPhone).
+- **Album and playlist pages:** the 240 pt cover sits beside a larger title, the artist, meta and the buttons, with the tracks below
+  (960 pt column).
+- **Full player:** wider than tall, the cover is beside the title, seek bar and controls (at most 520 pt); taller than wide (iPad
+  portrait), the phone's column at most 720 pt wide with cover and controls together in the middle.
+- **Keyboard and pointer (iPad):** space plays or pauses, ⌘→ and ⌘← skip; album cards lift under the pointer.
+- Home's shelves use the full width; its two buttons stay at most 520 pt.
 
 ## Checks
 
@@ -275,6 +295,10 @@ On a tablet (smallest width 600 dp or more, in either orientation; a phone turne
   `smartShuffle` (all songs kept, `first` first, no adjacent same artist when feasible, seed determinism),
   queue ops (play next / add to queue / remove / move / shuffle off restores), download resume (`.part` + Range against a
   tiny local HTTP server), JSON cache key excludes auth.
+- iPad UI test `SpinwellUITests/Turn` (needs a server and an album id, see the file): turning the iPad with an album page
+  pushed and the full player open keeps both and playback, and puts the cover beside the controls in landscape; `testSpaceKey`
+  checks that space plays and pauses in the full player and still types a space in the search field. An iPhone Duo
+  fold is checked by hand with tosbaha/duo-fold-control's `duo-hinge` (`closed` / `flat`; inner display `--display=3`).
 - Local test server: `tools/fixtures.sh <dir>` builds a tagged library; run Navidrome 0.64.2 on port 4533 against it
   (README "Test server"). Real server: `https://music.icefish-betta.ts.net` (credentials only on the developer's machine).
 

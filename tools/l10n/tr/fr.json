@@ -148,7 +148,7 @@
 "label_original": "Original",
 "action_sign_out": "Se déconnecter",
 "title_sign_out_confirm": "Se déconnecter ?",
-"msg_sign_out_confirm": "Vos téléchargements restent sur ce téléphone et reviennent quand vous vous reconnectez au même compte.",
+"msg_sign_out_confirm": "Vos téléchargements restent sur cet appareil et reviennent quand vous vous reconnectez au même compte.",
 "action_remove_all": "Tout supprimer",
 "title_remove_all_downloads": "Supprimer tous les téléchargements ?",
 "msg_remove_all_downloads": "Cela libère %s. Vous pourrez retélécharger les titres à tout moment.",
@@ -174,7 +174,7 @@
 "info_resume": "Si de la musique était en cours de lecture à la fermeture de l’app, elle repart tout de suite à l’ouverture. Quand cette option est désactivée, le lecteur s’ouvre là où vous vous étiez arrêté, en pause, et il suffit de toucher une fois pour continuer.",
 "info_offline_mode": "N’utilise que ce qui est téléchargé et ne contacte jamais le serveur. L’app bascule aussi toute seule dans ce mode dès que votre serveur est injoignable, par exemple quand Tailscale est désactivé.",
 "info_scrobble": "Indique à votre serveur ce que vous écoutez, afin que Écoutés récemment et Les plus écoutés restent exacts et que les compteurs de lectures augmentent. Les lectures hors ligne sont envoyées dès que vous êtes de nouveau en ligne.",
-"info_cache": "Les pochettes d’albums et les pages de la bibliothèque conservées sur votre téléphone pour que les écrans s’ouvrent instantanément et que vous puissiez parcourir hors ligne. Le vider ne pose aucun problème ; il se remplit de nouveau au fil de votre navigation.",
+"info_cache": "Les pochettes d’albums et les pages de la bibliothèque conservées sur votre appareil pour que les écrans s’ouvrent instantanément et que vous puissiez parcourir hors ligne. Le vider ne pose aucun problème ; il se remplit de nouveau au fil de votre navigation.",
 "info_downloads": "Les titres enregistrés pour l’écoute hors ligne. Les supprimer libère de l’espace ; vous pourrez les retélécharger à tout moment.",
 "info_about": "Spinwell est un lecteur gratuit et open source pour votre propre serveur Navidrome ou OpenSubsonic. Sans publicité, sans analyse d’audience.",
 "action_repeat": "Répéter",
@@ -184,7 +184,7 @@
 "err_needs_https": "Ce serveur nécessite une connexion sécurisée.",
 "err_no_downloaded_next": "Serveur injoignable, et le titre suivant n’est pas téléchargé.",
 "err_play_short": "Impossible de lire ce morceau",
-"err_play_stream": "Le serveur n'a pas envoyé d'audio lisible par ce téléphone.",
+"err_play_stream": "Le serveur n'a pas envoyé d'audio lisible par cet appareil.",
 "err_play_local": "Le fichier téléchargé ne peut pas être ouvert.",
 "label_title": "Titre",
 "label_duration": "Durée",
@@ -193,5 +193,6 @@
 "title_remove_downloads_confirm": "Supprimer les téléchargements ?",
 "label_version": "Version",
 "label_source_code": "Code source",
-"fmt_free_space": "%s disponibles sur cet iPhone"
+"fmt_free_space": "%s disponibles sur cet appareil",
+"a11y_play_pause": "Lire ou mettre en pause"
 }

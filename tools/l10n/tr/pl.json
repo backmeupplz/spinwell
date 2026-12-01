@@ -173,7 +173,7 @@
   "label_original": "Oryginał",
   "action_sign_out": "Wyloguj się",
   "title_sign_out_confirm": "Wylogować się?",
-  "msg_sign_out_confirm": "Pobrane utwory zostają na tym telefonie i wrócą, gdy zalogujesz się na to samo konto.",
+  "msg_sign_out_confirm": "Pobrane utwory zostają na tym urządzeniu i wrócą, gdy zalogujesz się na to samo konto.",
   "action_remove_all": "Usuń wszystkie",
   "title_remove_all_downloads": "Usunąć wszystkie pobrane?",
   "msg_remove_all_downloads": "Zwolni to %s. Utwory możesz pobrać ponownie w dowolnej chwili.",
@@ -199,7 +199,7 @@
   "info_resume": "Jeśli muzyka grała w chwili zamknięcia aplikacji, po jej otwarciu zacznie grać od razu. Gdy ta opcja jest wyłączona, odtwarzacz otwiera się w miejscu, w którym skończyłeś, wstrzymany, więc wystarczy jedno dotknięcie, aby kontynuować.",
   "info_offline_mode": "Korzystaj tylko z pobranych utworów i nigdy nie łącz się z serwerem. Aplikacja przełącza się na ten tryb także sama, gdy Twój serwer jest nieosiągalny, na przykład gdy Tailscale jest wyłączony.",
   "info_scrobble": "Informuj serwer, czego słuchasz, aby Ostatnio odtwarzane i Najczęściej odtwarzane były dokładne, a liczniki odtworzeń rosły. Odtworzenia offline zostaną wysłane, gdy wrócisz online.",
-  "info_cache": "Okładki albumów i strony biblioteki przechowywane na telefonie, dzięki czemu ekrany otwierają się natychmiast i możesz przeglądać bibliotekę offline. Wyczyszczenie jest bezpieczne, bo pamięć wypełnia się ponownie podczas przeglądania.",
+  "info_cache": "Okładki albumów i strony biblioteki przechowywane na urządzeniu, dzięki czemu ekrany otwierają się natychmiast i możesz przeglądać bibliotekę offline. Wyczyszczenie jest bezpieczne, bo pamięć wypełnia się ponownie podczas przeglądania.",
   "info_downloads": "Utwory zapisane do słuchania offline. Usunięcie ich zwalnia miejsce, a pobrać je ponownie możesz w dowolnej chwili.",
   "info_about": "Spinwell to darmowy odtwarzacz o otwartym kodzie dla Twojego własnego serwera Navidrome lub OpenSubsonic. Bez reklam i analityki.",
   "action_repeat": "Powtarzaj",
@@ -209,7 +209,7 @@
   "err_needs_https": "Ten serwer wymaga bezpiecznego połączenia.",
   "err_no_downloaded_next": "Nie można połączyć się z serwerem, a następny utwór nie jest pobrany.",
   "err_play_short": "Nie udało się odtworzyć utworu",
-  "err_play_stream": "Serwer nie wysłał dźwięku, który ten telefon może odtworzyć.",
+  "err_play_stream": "Serwer nie wysłał dźwięku, który to urządzenie może odtworzyć.",
   "err_play_local": "Nie można otworzyć pobranego pliku.",
   "label_title": "Tytuł",
   "label_duration": "Czas trwania",
@@ -218,5 +218,6 @@
   "title_remove_downloads_confirm": "Usunąć pobrane?",
   "label_version": "Wersja",
   "label_source_code": "Kod źródłowy",
-  "fmt_free_space": "Wolne miejsce na tym iPhonie: %s"
+  "fmt_free_space": "Wolne miejsce na tym urządzeniu: %s",
+"a11y_play_pause": "Odtwórz lub wstrzymaj"
 }

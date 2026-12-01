@@ -52,7 +52,8 @@ private fun Modifier.scaledBox(width: () -> Float, scale: () -> Float) = layout 
 }
 
 @Composable
-fun BoxScope.PlayerSheet(exp: Animatable<Float, AnimationVector1D>, barH: Dp, miniH: Dp, statusTop: Dp, navBottom: Dp) {
+/** [start]: the navigation rail beside it on a wide window; the mini player sits right of it, the full player covers it */
+fun BoxScope.PlayerSheet(exp: Animatable<Float, AnimationVector1D>, barH: Dp, miniH: Dp, statusTop: Dp, navBottom: Dp, start: Dp = 0.dp) {
     // everything below reads these derived values, so queue edits (index, added items, persist) don't recompose the whole sheet
     val curState = remember { derivedStateOf { Audio.q.current } }
     val ctxName by remember { derivedStateOf { Audio.q.ctx.title } }
@@ -103,6 +104,8 @@ fun BoxScope.PlayerSheet(exp: Animatable<Float, AnimationVector1D>, barH: Dp, mi
         val coverX1 = if (land) (W / 2f - cs) / 2f else (W - cs) / 2f
         val sidePad = cx0 + px(28.dp)
         val miniMargin = px(8.dp)
+        val miniStart = px(start) + miniMargin
+        val Wm = W - px(start) // the mini row's own width plus its margins: its contents are laid out from this
         val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
 
         fun expand() = scope.launch { exp.animateTo(1f, spring(0.85f, Spring.StiffnessMediumLow)) }
@@ -111,10 +114,10 @@ fun BoxScope.PlayerSheet(exp: Animatable<Float, AnimationVector1D>, barH: Dp, mi
 
         Box(
             Modifier
-                .offset { IntOffset(lerp(miniMargin, 0f, exp.value).roundToInt(), lerp(miniTop, 0f, exp.value).roundToInt()) }
+                .offset { IntOffset(lerp(miniStart, 0f, exp.value).roundToInt(), lerp(miniTop, 0f, exp.value).roundToInt()) }
                 .layout { m, _ ->
                     val e = exp.value
-                    val w = lerp(W - 2 * miniMargin, W, e).roundToInt(); val h = lerp(miniHpx, H, e).roundToInt()
+                    val w = lerp(W - miniStart - miniMargin, W, e).roundToInt(); val h = lerp(miniHpx, H, e).roundToInt()
                     val p = m.measure(Constraints.fixed(w, h))
                     layout(w, h) { p.place(0, 0) }
                 }
@@ -191,7 +194,7 @@ fun BoxScope.PlayerSheet(exp: Animatable<Float, AnimationVector1D>, barH: Dp, mi
                 Text(
                     song.title, style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold, fontSize = 24.sp, lineHeight = 30.sp),
                     maxLines = if (twoLines) 2 else 1, overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.scaledBox({ lerp(W - px(70.dp) - px(112.dp), padW - px(52.dp), exp.value) }, { lerp(0.625f, 1f, exp.value) }),
+                    modifier = Modifier.scaledBox({ lerp(Wm - px(70.dp) - px(112.dp), padW - px(52.dp), exp.value) }, { lerp(0.625f, 1f, exp.value) }),
                 )
                 val err = Audio.error
                 Text(
@@ -200,7 +203,7 @@ fun BoxScope.PlayerSheet(exp: Animatable<Float, AnimationVector1D>, barH: Dp, mi
                     style = if (err != null && twoLines) MaterialTheme.typography.bodySmall else MaterialTheme.typography.titleMedium.copy(fontSize = 16.sp),
                     color = if (err == null) Muted else MaterialTheme.colorScheme.error,
                     maxLines = if (err != null && twoLines) 2 else 1, overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.scaledBox({ lerp(W - px(70.dp) - px(112.dp), padW - px(52.dp), exp.value) }, { lerp(0.8125f, 1f, exp.value) })
+                    modifier = Modifier.scaledBox({ lerp(Wm - px(70.dp) - px(112.dp), padW - px(52.dp), exp.value) }, { lerp(0.8125f, 1f, exp.value) })
                         .clickable(enabled = fullShown && err == null && song.artistId.isNotEmpty()) { collapse(); Nav.push(Route.Artist(song.artistId, "player")) },
                 )
             }
@@ -208,7 +211,7 @@ fun BoxScope.PlayerSheet(exp: Animatable<Float, AnimationVector1D>, barH: Dp, mi
             // play / pause: a small button in the mini row that becomes the big one
             Box(
                 Modifier
-                    .offset { IntOffset(lerp(W - 2 * miniMargin - px(56.dp), cx0 + cw / 2f - px(36.dp), exp.value).roundToInt(), lerp(px(8.dp), controlsY1 - px(36.dp), exp.value).roundToInt()) }
+                    .offset { IntOffset(lerp(Wm - 2 * miniMargin - px(56.dp), cx0 + cw / 2f - px(36.dp), exp.value).roundToInt(), lerp(px(8.dp), controlsY1 - px(36.dp), exp.value).roundToInt()) }
                     .layout { m, _ ->
                         val s = lerp(px(48.dp), px(72.dp), exp.value).roundToInt()
                         val p = m.measure(Constraints.fixed(s, s)); layout(s, s) { p.place(0, 0) }

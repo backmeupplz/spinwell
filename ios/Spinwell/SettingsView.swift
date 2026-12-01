@@ -140,13 +140,13 @@ struct SettingsView: View {
                         }
                     }
                 }
-                SettingRow("Cache", symbol: "photo.stack.fill", tint: .gray, info: "Album covers and library pages kept on your phone so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse.", id: "cache") {
+                SettingRow("Cache", symbol: "photo.stack.fill", tint: .gray, info: "Album covers and library pages kept on your device so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse.", id: "cache") {
                     VStack(alignment: .trailing, spacing: 6) {
                         Text("Covers and library: \(bytes(cacheBytes))").font(.footnote).multilineTextAlignment(.trailing)
                         Button("Clear") { app.clearCache(); cacheBytes = app.cacheSize() }.buttonStyle(.bordered).controlSize(.small)
                     }
                 }
-            } header: { Text("Storage") } footer: { if free > 0 { Text("\(bytes(free)) free on this iPhone") } }
+            } header: { Text("Storage") } footer: { if free > 0 { Text("\(bytes(free)) free on this device") } }
             Section("About") {
                 LabeledContent {
                     Text(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "").foregroundStyle(.secondary)
@@ -160,14 +160,14 @@ struct SettingsView: View {
             }
         }
         .listStyle(.insetGrouped)
-        .navigationTitle("Settings").navigationBarTitleDisplayMode(.inline)
+        .readable().navigationTitle("Settings").navigationBarTitleDisplayMode(.inline)
         .task {
             cacheBytes = await Task.detached { await app.cacheSize() }.value
             free = (try? URL.homeDirectory.resourceValues(forKeys: [.volumeAvailableCapacityForImportantUsageKey]).volumeAvailableCapacityForImportantUsage) ?? 0
         }
         .confirmationDialog("Sign out?", isPresented: $confirmSignOut, titleVisibility: .visible) {
             Button("Sign out", role: .destructive) { app.signOut() }
-        } message: { Text("Your downloads stay on this phone and come back when you sign in to the same account.") }
+        } message: { Text("Your downloads stay on this device and come back when you sign in to the same account.") }
         .confirmationDialog("Remove all downloads?", isPresented: $confirmRemove, titleVisibility: .visible) {
             Button("Remove all", role: .destructive) { app.downloads.removeAll() }
         } message: { Text("This frees \(bytes(dl)). You can download songs again any time.") }

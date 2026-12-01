@@ -77,7 +77,8 @@ fun SignIn() {
         scope.launch { try { Store.signIn(server, user, pass) } catch (e: Exception) { error = e.message ?: str(R.string.err_sign_in_failed) }; busy = false }
     }
     Column(
-        Modifier.fillMaxSize().systemBarsPadding().imePadding().verticalScroll(rememberScrollState()).padding(28.dp),
+        // at most 480 dp of fields in the middle of a wide window, like iOS
+        Modifier.fillMaxSize().systemBarsPadding().imePadding().verticalScroll(rememberScrollState()).padding(28.dp).wrapContentWidth().widthIn(max = 480.dp),
         verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Box(Modifier.size(88.dp).background(Surface2, androidx.compose.foundation.shape.RoundedCornerShape(24.dp)), contentAlignment = Alignment.Center) {
@@ -157,7 +158,10 @@ fun Shell() {
     val density = androidx.compose.ui.platform.LocalDensity.current
     val statusTop = with(density) { WindowInsets.statusBars.getTop(density).toDp() }
     val navBottom = with(density) { WindowInsets.navigationBars.getBottom(density).toDp() }
-    val barH = 56.dp + navBottom
+    // a tablet or an unfolded foldable puts the tabs in a rail on the start edge instead of the bottom bar
+    val rail = isWide()
+    val railW = if (rail) 80.dp else 0.dp
+    val barH = if (rail) navBottom else 56.dp + navBottom
     val miniH = 64.dp
     val offline = Net.offline
     val top = statusTop + if (offline) 30.dp else 0.dp
@@ -165,7 +169,7 @@ fun Shell() {
 
     CompositionLocalProvider(LocalBottom provides bottom, LocalTop provides top) {
         Box(Modifier.fillMaxSize()) {
-            SharedTransitionLayout {
+            SharedTransitionLayout(Modifier.padding(start = railW)) {
                 AnimatedContent(
                     Nav.top, Modifier.fillMaxSize(), label = "nav",
                     transitionSpec = {
@@ -201,24 +205,29 @@ fun Shell() {
                 Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(barH + miniH + 24.dp).graphicsLayer { translationY = exp.value * size.height * 1.2f }
                     .background(androidx.compose.ui.graphics.Brush.verticalGradient(0f to Color.Transparent, 0.16f to Bg)),
             )
+            if (rail) Column(
+                Modifier.align(Alignment.CenterStart).fillMaxHeight().width(railW).background(Bg).padding(top = statusTop + 24.dp, bottom = navBottom),
+                horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) { tabs.forEach { (route, label, icon) -> TabItem(route, label, icon, Modifier.fillMaxWidth().height(64.dp)) } }
             // tab bar slides away as the full player opens
-            Row(
+            else Row(
                 Modifier.align(Alignment.BottomCenter).fillMaxWidth().graphicsLayer { translationY = exp.value * size.height * 1.2f }
                     .background(Bg).padding(bottom = navBottom).height(56.dp),
                 verticalAlignment = Alignment.CenterVertically,
-            ) {
-                tabs.forEach { (route, label, icon) ->
-                    val sel = Nav.tab == route
-                    val tint by animateColorAsStateCompat(if (sel) Accent else Muted)
-                    Column(Modifier.weight(1f).fillMaxHeight().clickable(indication = null, interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }) { Nav.go(route) },
-                        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-                        Glyph(icon, tint, 24.dp)
-                        Text(stringResource(label), fontSize = 11.sp, color = tint, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 2.dp))
-                    }
-                }
-            }
-            if (hasPlayer) PlayerSheet(exp, barH, miniH, statusTop, navBottom)
+            ) { tabs.forEach { (route, label, icon) -> TabItem(route, label, icon, Modifier.weight(1f).fillMaxHeight()) } }
+            if (hasPlayer) PlayerSheet(exp, barH, miniH, statusTop, navBottom, railW)
         }
+    }
+}
+
+@Composable
+private fun TabItem(route: Route, label: Int, icon: androidx.compose.ui.graphics.vector.ImageVector, modifier: Modifier) {
+    val sel = Nav.tab == route
+    val tint by animateColorAsStateCompat(if (sel) Accent else Muted)
+    Column(modifier.clickable(indication = null, interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }) { Nav.go(route) },
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+        Glyph(icon, tint, 24.dp)
+        Text(stringResource(label), fontSize = 11.sp, color = tint, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 2.dp))
     }
 }
 

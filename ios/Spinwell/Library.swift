@@ -35,6 +35,7 @@ struct LibraryView: View {
             }
             .id(tab).transition(.opacity)
         }
+        .readable(1040)
         .navigationTitle("Library").navigationBarTitleDisplayMode(.inline)
     }
 }
@@ -156,7 +157,7 @@ struct AlbumsGrid: View {
 
     var body: some View {
         ScrollView {
-            let cols = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
+            let cols = [GridItem(.adaptive(minimum: 136), spacing: 12)] // two on any phone (320 pt too), more on a wide window
             HStack {
                 Menu {
                     Picker(selection: $sort) { ForEach(Sort.allCases, id: \.self) { Text(verbatim: $0.title) } } label: { Text("Sort: \(sort.title)") }

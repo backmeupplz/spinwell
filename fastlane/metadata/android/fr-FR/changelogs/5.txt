@@ -1,0 +1,1 @@
+Spinwell est désormais à l’aise sur les grands écrans. Sur iPad, tablettes et pliables ouverts, vous avez une barre latérale ou un rail de navigation, et les pages d’album et le lecteur complet profitent de la largeur, avec le lecteur sur deux colonnes en paysage. Sur iPad, la barre d’espace lance et met en pause la lecture, et ⌘← et ⌘→ changent de titre.

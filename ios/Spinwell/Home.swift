@@ -33,7 +33,7 @@ struct HomeView: View {
                         .buttonStyle(Press()).accessibilityIdentifier("shuffle-all")
                     Button { nav.open(.favorites) } label: { Pill(title: "Favorites", symbol: "heart.fill") }.buttonStyle(Press())
                 }
-                .padding(.horizontal, 16)
+                .frame(maxWidth: 520).padding(.horizontal, 16)
                 if let error, shelves.allSatisfy({ $0.albums.isEmpty }) { ErrorLine(text: error).frame(maxWidth: .infinity) }
                 ForEach(shelves.filter { !$0.albums.isEmpty }) { shelf in
                     VStack(alignment: .leading, spacing: 6) {

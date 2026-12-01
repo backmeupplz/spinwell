@@ -43,13 +43,30 @@ struct Root: View {
             Tab("Downloads", systemImage: "arrow.down.circle.fill", value: AppTab.downloads) { Stack { DownloadsView() } }
             Tab("Search", systemImage: "magnifyingglass", value: AppTab.search, role: .search) { Stack { SearchView() } }
         }
+        .tabViewStyle(.sidebarAdaptable) // iPad: tab bar on top that opens into a sidebar; iPhone keeps the bottom bar
         .tabBarMinimizeBehavior(.onScrollDown)
         .tabViewBottomAccessory(isEnabled: player.hasSong) { MiniPlayer(ns: ns) { showPlayer = true } }
         .environment(\.zoomNS, ns)
+        .background { Shortcuts() }
         .fullScreenCover(isPresented: $showPlayer) {
             FullPlayer().navigationTransition(.zoom(sourceID: "player", in: ns))
         }
         .onAppear { if player.restoredWasPlaying { showPlayer = true } else if ["player", "upnext", "lyrics"].contains(where: Hooks.flag) { showPlayer = true } }
+    }
+}
+
+/// A hardware keyboard (iPad): space plays or pauses, ⌘→ and ⌘← skip. Invisible buttons, so the shortcuts list under ⌘ shows them.
+/// On the tab view and on the full player, which is presented over it (the tab view's shortcuts don't reach it).
+struct Shortcuts: View {
+    var body: some View {
+        if player.hasSong {
+            VStack {
+                Button("Play or pause") { player.toggle() }.keyboardShortcut(.space, modifiers: []) // a fixed title: a changing one drops the shortcut
+                Button("Next") { player.next() }.keyboardShortcut(.rightArrow, modifiers: .command)
+                Button("Previous") { player.previous() }.keyboardShortcut(.leftArrow, modifiers: .command)
+            }
+            .opacity(0).allowsHitTesting(false).accessibilityHidden(true)
+        }
     }
 }
 

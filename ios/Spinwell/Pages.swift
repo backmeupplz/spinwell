@@ -20,6 +20,7 @@ struct CollectionPage: View {
     @State private var error: String?
     @State private var loaded = false
     @State private var confirmRemove = false
+    @State private var wide = false
 
     /// Disc, then track; songs without numbers keep the server's order. Play and the list then agree.
     static func inDiscOrder(_ l: [Song]) -> [Song] {
@@ -35,7 +36,6 @@ struct CollectionPage: View {
         ScrollView {
             VStack(spacing: 10) {
                 hero
-                actions
                 if let error, songs.isEmpty { ErrorLine(text: error) }
                 tracks
                 if let n = notes, !n.isEmpty {
@@ -49,6 +49,8 @@ struct CollectionPage: View {
                 .frame(height: 520).ignoresSafeArea().animation(.easeInOut(duration: 0.5), value: tint)
         }
         .scrollIndicators(.hidden)
+        .onGeometryChange(for: Bool.self) { $0.size.width >= wideWidth } action: { wide = $0 }
+        .readable(960)
         .navigationBarTitleDisplayMode(.inline)
         .task(id: app.offline) { await load() }
         .task(id: coverArt) {
@@ -62,29 +64,41 @@ struct CollectionPage: View {
         }
     }
 
+    /// Cover above the title on a phone; on a wide window (iPad, iPhone Duo inner display) the cover sits beside the title and
+    /// buttons. AnyLayout keeps the views (and the loaded page) when a fold or resize switches between the two.
     private var hero: some View {
-        VStack(spacing: 3) {
-            Cover(id: coverArt, size: 200, radius: 12, symbol: kind == "playlist" ? "music.note.list" : "music.note")
-                .frame(width: 200, height: 200)
+        let layout = wide ? AnyLayout(HStackLayout(alignment: .bottom, spacing: 24)) : AnyLayout(VStackLayout(spacing: 11))
+        let align: HorizontalAlignment = wide ? .leading : .center
+        return layout {
+            Cover(id: coverArt, size: wide ? 240 : 200, radius: 12, symbol: kind == "playlist" ? "music.note.list" : "music.note")
+                .frame(width: wide ? 240 : 200, height: wide ? 240 : 200)
                 .shadow(color: .black.opacity(0.4), radius: 16, y: 8)
-                .padding(.top, 2).padding(.bottom, 8)
-            Text(title).font(.title3.bold()).multilineTextAlignment(.center).lineLimit(2)
-            if let artist {
-                if let artistId, kind == "album" {
-                    Button(artist) { nav.open(.artist(artistId, "album-\(id)-artist")) }.font(.subheadline.weight(.semibold)).foregroundStyle(.tint)
-                } else { Text(artist).font(.subheadline.weight(.semibold)).foregroundStyle(.tint) }
-            }
-            HStack(spacing: 6) {
-                Text(meta).font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.center)
-                if kind == "album", let b = albumBadge(songs) {
-                    Text(b).font(.system(size: 10, weight: .semibold)).padding(.horizontal, 6).padding(.vertical, 2)
-                        .background(.white.opacity(0.14), in: .capsule)
+                .padding(.top, 2)
+                .opacity(loaded || !title.isEmpty ? 1 : 0)
+                .animation(.smooth, value: title)
+            VStack(alignment: align, spacing: 10) {
+                VStack(alignment: align, spacing: 3) {
+                    Text(title).font(wide ? .title.bold() : .title3.bold()).multilineTextAlignment(wide ? .leading : .center).lineLimit(2)
+                    if let artist {
+                        if let artistId, kind == "album" {
+                            Button(artist) { nav.open(.artist(artistId, "album-\(id)-artist")) }.font(.subheadline.weight(.semibold)).foregroundStyle(.tint)
+                        } else { Text(artist).font(.subheadline.weight(.semibold)).foregroundStyle(.tint) }
+                    }
+                    HStack(spacing: 6) {
+                        Text(meta).font(.caption).foregroundStyle(.secondary).multilineTextAlignment(wide ? .leading : .center)
+                        if kind == "album", let b = albumBadge(songs) {
+                            Text(b).font(.system(size: 10, weight: .semibold)).padding(.horizontal, 6).padding(.vertical, 2)
+                                .background(.white.opacity(0.14), in: .capsule)
+                        }
+                    }
                 }
+                .opacity(loaded || !title.isEmpty ? 1 : 0)
+                .animation(.smooth, value: title)
+                actions.frame(maxWidth: wide ? 520 : nil)
             }
+            .frame(maxWidth: wide ? .infinity : nil, alignment: .leading)
         }
         .padding(.horizontal, 16)
-        .opacity(loaded || !title.isEmpty ? 1 : 0)
-        .animation(.smooth, value: title)
     }
 
     private var actions: some View {
@@ -109,7 +123,6 @@ struct CollectionPage: View {
                 RoundGlyph(symbol: "ellipsis")
             }.accessibilityLabel("More")
         }
-        .padding(.horizontal, 16)
     }
 
     private var tracks: some View {

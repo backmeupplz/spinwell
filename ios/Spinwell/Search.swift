@@ -79,7 +79,7 @@ struct SearchView: View {
             .padding(.top, 4)
         }
         .scrollDismissesKeyboard(.immediately)
-        .navigationTitle("Search").navigationBarTitleDisplayMode(.inline)
+        .readable(900).navigationTitle("Search").navigationBarTitleDisplayMode(.inline)
         .searchable(text: $query, prompt: app.offline ? Text("Search downloads") : Text("Artists, albums, songs"))
         .searchFocused($focus)
         .onSubmit(of: .search) { Recents.add(q); recents = Recents.all }

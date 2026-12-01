@@ -148,7 +148,7 @@
 "label_original": "Asli",
 "action_sign_out": "Keluar",
 "title_sign_out_confirm": "Keluar?",
-"msg_sign_out_confirm": "Unduhan Anda tetap ada di ponsel ini dan akan muncul kembali saat Anda masuk ke akun yang sama.",
+"msg_sign_out_confirm": "Unduhan Anda tetap ada di perangkat ini dan akan muncul kembali saat Anda masuk ke akun yang sama.",
 "action_remove_all": "Hapus semua",
 "title_remove_all_downloads": "Hapus semua unduhan?",
 "msg_remove_all_downloads": "Ini membebaskan %s. Anda dapat mengunduh lagu lagi kapan saja.",
@@ -174,7 +174,7 @@
 "info_resume": "Jika musik sedang diputar saat aplikasi ditutup, musik langsung diputar lagi saat Anda membuka aplikasi. Saat dinonaktifkan, pemutar terbuka di posisi terakhir Anda dalam keadaan dijeda, sehingga satu ketukan cukup untuk melanjutkan.",
 "info_offline_mode": "Hanya memakai yang sudah diunduh dan tidak pernah menghubungi server. Aplikasi juga beralih ke mode ini dengan sendirinya setiap kali server Anda tidak dapat dijangkau, misalnya saat Tailscale mati.",
 "info_scrobble": "Memberi tahu server Anda apa yang Anda dengarkan, agar Baru diputar dan Paling sering diputar tetap akurat dan jumlah pemutaran bertambah. Pemutaran saat offline dikirim setelah Anda kembali online.",
-"info_cache": "Sampul album dan halaman pustaka yang disimpan di ponsel Anda agar layar terbuka seketika dan Anda bisa menjelajah secara offline. Mengosongkannya aman; cache terisi lagi saat Anda menjelajah.",
+"info_cache": "Sampul album dan halaman pustaka yang disimpan di perangkat Anda agar layar terbuka seketika dan Anda bisa menjelajah secara offline. Mengosongkannya aman; cache terisi lagi saat Anda menjelajah.",
 "info_downloads": "Lagu yang disimpan untuk didengarkan secara offline. Menghapusnya membebaskan ruang; Anda dapat mengunduhnya lagi kapan saja.",
 "info_about": "Spinwell adalah pemutar gratis dan open source untuk server Navidrome atau OpenSubsonic milik Anda sendiri. Tanpa iklan, tanpa analitik.",
 "action_repeat": "Ulangi",
@@ -184,7 +184,7 @@
 "err_needs_https": "Server ini memerlukan koneksi aman.",
 "err_no_downloaded_next": "Tidak dapat terhubung ke server, dan lagu berikutnya belum diunduh.",
 "err_play_short": "Lagu ini tidak dapat diputar",
-"err_play_stream": "Server tidak mengirim audio yang dapat diputar ponsel ini.",
+"err_play_stream": "Server tidak mengirim audio yang dapat diputar perangkat ini.",
 "err_play_local": "File yang diunduh tidak dapat dibuka.",
 "label_title": "Judul",
 "label_duration": "Durasi",
@@ -193,5 +193,6 @@
 "title_remove_downloads_confirm": "Hapus unduhan?",
 "label_version": "Versi",
 "label_source_code": "Kode sumber",
-"fmt_free_space": "%s tersisa di iPhone ini"
+"fmt_free_space": "%s tersisa di perangkat ini",
+"a11y_play_pause": "Putar atau jeda"
 }

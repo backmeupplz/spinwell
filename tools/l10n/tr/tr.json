@@ -148,7 +148,7 @@
 "label_original": "Orijinal",
 "action_sign_out": "Çıkış yap",
 "title_sign_out_confirm": "Çıkış yapılsın mı?",
-"msg_sign_out_confirm": "İndirdiklerin bu telefonda kalır ve aynı hesapla tekrar giriş yaptığında geri gelir.",
+"msg_sign_out_confirm": "İndirdiklerin bu cihazda kalır ve aynı hesapla tekrar giriş yaptığında geri gelir.",
 "action_remove_all": "Tümünü kaldır",
 "title_remove_all_downloads": "Tüm indirmeler kaldırılsın mı?",
 "msg_remove_all_downloads": "Bu işlem %s yer açar. Şarkıları istediğin zaman tekrar indirebilirsin.",
@@ -174,7 +174,7 @@
 "info_resume": "Uygulama kapatıldığında müzik çalıyorsa, uygulamayı açtığında hemen yeniden başlatır. Bu kapalıyken oynatıcı kaldığın yerde duraklatılmış olarak açılır, tek dokunuşla devam edersin.",
 "info_offline_mode": "Yalnızca indirilenleri kullanır ve sunucuyla hiç iletişime geçmez. Sunucuna ulaşılamadığında, örneğin Tailscale kapalıyken, uygulama da kendiliğinden bu moda geçer.",
 "info_scrobble": "Sunucuna ne dinlediğini bildirir; böylece Son çalınanlar ve En çok dinlenen doğru kalır ve dinlenme sayıları artar. Çevrimdışıyken yapılan dinlemeler tekrar çevrimiçi olduğunda gönderilir.",
-"info_cache": "Ekranların anında açılması ve çevrimdışıyken gezebilmen için telefonunda tutulan albüm kapakları ve kitaplık sayfaları. Temizlemek güvenlidir; gezindikçe yeniden dolar.",
+"info_cache": "Ekranların anında açılması ve çevrimdışıyken gezebilmen için cihazında tutulan albüm kapakları ve kitaplık sayfaları. Temizlemek güvenlidir; gezindikçe yeniden dolar.",
 "info_downloads": "Çevrimdışı dinlemek için kaydedilen şarkılar. Kaldırmak yer açar; istediğin zaman tekrar indirebilirsin.",
 "info_about": "Spinwell, kendi Navidrome veya OpenSubsonic sunucun için ücretsiz, açık kaynaklı bir oynatıcıdır. Reklam yok, analiz yok.",
 "action_repeat": "Tekrarla",
@@ -184,7 +184,7 @@
 "err_needs_https": "Bu sunucu güvenli bir bağlantı gerektiriyor.",
 "err_no_downloaded_next": "Sunucuya ulaşılamıyor ve sıradaki şarkı indirilmemiş.",
 "err_play_short": "Bu şarkı çalınamadı",
-"err_play_stream": "Sunucu bu telefonun çalabileceği bir ses göndermedi.",
+"err_play_stream": "Sunucu bu cihazın çalabileceği bir ses göndermedi.",
 "err_play_local": "İndirilen dosya açılamıyor.",
 "label_title": "Başlık",
 "label_duration": "Süre",
@@ -193,5 +193,6 @@
 "title_remove_downloads_confirm": "İndirmeler kaldırılsın mı?",
 "label_version": "Sürüm",
 "label_source_code": "Kaynak kodu",
-"fmt_free_space": "Bu iPhone'da %s boş"
+"fmt_free_space": "Bu cihazda %s boş",
+"a11y_play_pause": "Oynat veya duraklat"
 }

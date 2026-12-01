@@ -169,7 +169,7 @@
     <string name="label_original">Original</string>
     <string name="action_sign_out">Terminar sessão</string>
     <string name="title_sign_out_confirm">Terminar sessão?</string>
-    <string name="msg_sign_out_confirm">As suas transferências ficam neste telemóvel e voltam quando iniciar sessão na mesma conta.</string>
+    <string name="msg_sign_out_confirm">As suas transferências ficam neste dispositivo e voltam quando iniciar sessão na mesma conta.</string>
     <string name="action_remove_all">Remover tudo</string>
     <string name="title_remove_all_downloads">Remover todas as transferências?</string>
     <string name="msg_remove_all_downloads">Isto liberta %s. Pode transferir as músicas de novo quando quiser.</string>
@@ -195,12 +195,12 @@
     <string name="info_resume">Se estava a tocar música quando a app foi fechada, volta a reproduzi-la logo que abrir a app. Quando está desativado, o leitor abre onde ficou, em pausa, e um toque continua.</string>
     <string name="info_offline_mode">Usa apenas o que está transferido e nunca contacta o servidor. A app também muda para este modo sozinha sempre que não consegue aceder ao servidor, por exemplo quando o Tailscale está desligado.</string>
     <string name="info_scrobble">Diz ao seu servidor o que ouve, para que Reproduzidas recentemente e Mais reproduzidos fiquem corretos e as contagens de reproduções aumentem. As reproduções feitas sem ligação são enviadas quando voltar a estar online.</string>
-    <string name="info_cache">Capas de álbuns e páginas da biblioteca guardadas no seu telemóvel para que os ecrãs abram de imediato e possa navegar sem ligação. Limpá-la é seguro; volta a encher-se à medida que navega.</string>
+    <string name="info_cache">Capas de álbuns e páginas da biblioteca guardadas no seu dispositivo para que os ecrãs abram de imediato e possa navegar sem ligação. Limpá-la é seguro; volta a encher-se à medida que navega.</string>
     <string name="info_downloads">Músicas guardadas para ouvir sem ligação. Removê-las liberta o espaço; pode transferi-las de novo quando quiser.</string>
     <string name="info_about">O Spinwell é um leitor gratuito e de código aberto para o seu próprio servidor Navidrome ou OpenSubsonic. Sem anúncios, sem análises de utilização.</string>
     <string name="action_repeat">Repetir</string>
     <string name="err_no_downloaded_next">Não foi possível contactar o servidor e a música seguinte não está transferida.</string>
     <string name="err_play_short">Não foi possível reproduzir esta música</string>
-    <string name="err_play_stream">O servidor não enviou áudio que este telemóvel consiga reproduzir.</string>
+    <string name="err_play_stream">O servidor não enviou áudio que este dispositivo consiga reproduzir.</string>
     <string name="err_play_local">Não é possível abrir o ficheiro transferido.</string>
 </resources>

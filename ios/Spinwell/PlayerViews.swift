@@ -105,9 +105,16 @@ struct FullPlayer: View {
     @State private var dx: CGFloat = 0
     @State private var forward = true
     @State private var tint = FullPlayer.startTint()
+    @State private var area = CGSize.zero
 
     var body: some View {
         let s = player.current
+        // A wide window wider than tall (iPad in landscape, iPhone Duo inner display) puts the cover beside the controls; a wide
+        // tall one (iPad in portrait) keeps the phone's column, centered. AnyLayout keeps the views (and a seek drag) when a fold
+        // or resize switches between them.
+        let side = area.width >= wideWidth && area.width > area.height
+        let tall = area.width >= wideWidth && !side // the cover stops growing, and cover and controls sit together in the middle
+        let layout = side ? AnyLayout(HStackLayout(spacing: 24)) : AnyLayout(VStackLayout(spacing: 0))
         ZStack {
             LinearGradient(colors: [tint, tint.opacity(0.45), .black], startPoint: .top, endPoint: .bottom).ignoresSafeArea()
             VStack(spacing: 0) {
@@ -122,16 +129,22 @@ struct FullPlayer: View {
                     Menu { if let s { SongMenu(song: s) } } label: { Image(systemName: "ellipsis").font(.title3).frame(width: 44, height: 44) }.accessibilityLabel("More")
                 }
                 .foregroundStyle(.white).padding(.horizontal, 12)
-                Spacer(minLength: 8)
-                cover(s)
-                Spacer(minLength: 12)
-                titleRow(s).padding(.horizontal, 28)
-                if let e = player.error { Text(e).font(.caption).foregroundStyle(.orange).lineLimit(2).padding(.horizontal, 28).padding(.top, 6) }
-                SeekBar().padding(.horizontal, 28).padding(.top, 14)
-                transport.padding(.top, 8)
-                bottomRow(s).padding(.horizontal, 28).padding(.top, 8).padding(.bottom, 8)
+                layout {
+                    cover(s).frame(maxHeight: tall ? 720 : nil).padding(.top, 8).padding(.bottom, side ? 8 : 12)
+                    VStack(spacing: 0) {
+                        titleRow(s).padding(.horizontal, 28)
+                        if let e = player.error { Text(e).font(.caption).foregroundStyle(.orange).lineLimit(2).padding(.horizontal, 28).padding(.top, 6) }
+                        SeekBar().padding(.horizontal, 28).padding(.top, 14)
+                        transport.padding(.top, 8)
+                        bottomRow(s).padding(.horizontal, 28).padding(.top, 8).padding(.bottom, 8)
+                    }
+                    .frame(maxWidth: side ? 520 : nil)
+                }
+                .frame(maxWidth: side ? .infinity : 720, maxHeight: .infinity)
             }
         }
+        .onGeometryChange(for: CGSize.self) { $0.size } action: { area = $0 }
+        .background { Shortcuts() } // the tab view's don't reach a full-screen cover
         .foregroundStyle(.white)
         .sheet(isPresented: $showQueue) { UpNextView().presentationDetents([.large]).presentationDragIndicator(.visible) }
         .sheet(isPresented: $showLyrics) { LyricsView().presentationDetents([.large]).presentationDragIndicator(.visible) }

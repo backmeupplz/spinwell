@@ -378,7 +378,7 @@ struct Saved: Codable { var queue: QueueState; var position: Double; var wasPlay
         } else {
             // a dead server behind a proxy answers 502, which AVPlayer reports like a bad file: ask the server, and if it is gone, go on offline
             let n = loads, id = q.current?.id, resume = wantPlay
-            stop(String(localized: "The server didn't send audio this phone can play."))
+            stop(String(localized: "The server didn't send audio this device can play."))
             Task {
                 await app.ping()
                 guard app.offline, loads == n, q.current?.id == id else { return }

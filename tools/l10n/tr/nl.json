@@ -148,7 +148,7 @@
 "label_original": "Origineel",
 "action_sign_out": "Uitloggen",
 "title_sign_out_confirm": "Uitloggen?",
-"msg_sign_out_confirm": "Je downloads blijven op deze telefoon staan en zijn er weer als je inlogt met hetzelfde account.",
+"msg_sign_out_confirm": "Je downloads blijven op dit apparaat staan en zijn er weer als je inlogt met hetzelfde account.",
 "action_remove_all": "Alles verwijderen",
 "title_remove_all_downloads": "Alle downloads verwijderen?",
 "msg_remove_all_downloads": "Dit maakt %s vrij. Je kunt nummers altijd opnieuw downloaden.",
@@ -174,7 +174,7 @@
 "info_resume": "Als er muziek speelde toen je de app sloot, begint die meteen weer als je de app opent. Als dit uit staat, opent de speler waar je was gebleven, gepauzeerd, zodat één tik genoeg is om verder te luisteren.",
 "info_offline_mode": "Gebruik alleen wat is gedownload en maak nooit contact met de server. De app schakelt hier ook zelf naartoe als je server niet bereikbaar is, bijvoorbeeld wanneer Tailscale uit staat.",
 "info_scrobble": "Laat je server weten waar je naar luistert, zodat Recent afgespeeld en Meest afgespeeld kloppen en de afspeeltellers oplopen. Offline afgespeelde nummers worden verstuurd zodra je weer online bent.",
-"info_cache": "Albumcovers en bibliotheekpagina's die op je telefoon worden bewaard, zodat schermen direct openen en je ook offline kunt bladeren. Je kunt de cache veilig wissen; hij vult zich weer terwijl je bladert.",
+"info_cache": "Albumcovers en bibliotheekpagina's die op je apparaat worden bewaard, zodat schermen direct openen en je ook offline kunt bladeren. Je kunt de cache veilig wissen; hij vult zich weer terwijl je bladert.",
 "info_downloads": "Nummers die zijn opgeslagen om offline te luisteren. Als je ze verwijdert, komt de ruimte vrij; je kunt ze altijd opnieuw downloaden.",
 "info_about": "Spinwell is een gratis, opensourcespeler voor je eigen Navidrome- of OpenSubsonic-server. Geen advertenties, geen analytics.",
 "action_repeat": "Herhalen",
@@ -184,7 +184,7 @@
 "err_needs_https": "Deze server heeft een beveiligde verbinding nodig.",
 "err_no_downloaded_next": "Kan de server niet bereiken en het volgende nummer is niet gedownload.",
 "err_play_short": "Kan dit nummer niet afspelen",
-"err_play_stream": "De server stuurde geen audio die deze telefoon kan afspelen.",
+"err_play_stream": "De server stuurde geen audio die dit apparaat kan afspelen.",
 "err_play_local": "Het gedownloade bestand kan niet worden geopend.",
 "label_title": "Titel",
 "label_duration": "Duur",
@@ -193,5 +193,6 @@
 "title_remove_downloads_confirm": "Downloads verwijderen?",
 "label_version": "Versie",
 "label_source_code": "Broncode",
-"fmt_free_space": "%s vrij op deze iPhone"
+"fmt_free_space": "%s vrij op dit apparaat",
+"a11y_play_pause": "Afspelen of pauzeren"
 }

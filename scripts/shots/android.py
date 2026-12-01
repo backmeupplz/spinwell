@@ -93,7 +93,7 @@ def containing(s):
 
 def size():
     w, h = map(int, adb('shell', 'wm', 'size').split()[-1].split(b'x'))
-    return w, h
+    return (h, w) if os.environ.get('SHOTS_ROTATION', '0') in ('1', '3') else (w, h)  # wm size is the unturned panel
 
 
 def demo_status_bar():
@@ -109,7 +109,7 @@ def demo_status_bar():
 def sign_in():
     en = strings('values')
     adb('shell', 'cmd', 'locale', 'set-app-locales', APP, '--locales', 'en')
-    adb('shell', 'monkey', '-p', APP, '-c', 'android.intent.category.LAUNCHER', '1')
+    adb('shell', 'am', 'start', '-W', '-n', APP + '/.Main')  # not monkey: it exits 251 on some emulator images
     for hint, value in (('label_server', URL), ('label_username', USER), ('label_password', PASS)):
         field = find(exactly(en[hint]))
         tap(field)
@@ -252,7 +252,8 @@ def main():
     adb('shell', 'wm', 'size', 'reset')
     adb('shell', 'wm', 'density', 'reset')
     adb('shell', 'settings', 'put', 'system', 'accelerometer_rotation', '0')
-    adb('shell', 'settings', 'put', 'system', 'user_rotation', '0')
+    # SHOTS_ROTATION=1 turns a landscape-first tablet (Pixel Tablet) to portrait, the shape of the Play 7" and 10" frames
+    adb('shell', 'settings', 'put', 'system', 'user_rotation', os.environ.get('SHOTS_ROTATION', '0'))
     demo_status_bar()
     # A tablet's launcher keeps its taskbar (app icons) over the bottom of every app, so turn the launcher off for the walk
     home = None
@@ -287,6 +288,7 @@ def main():
     finally:
         if home:
             adb('shell', 'pm', 'enable', home)
+        adb('shell', 'settings', 'put', 'system', 'user_rotation', '0')  # a shared emulator goes back to its natural turn
     if failed:
         raise SystemExit('failed: ' + ' '.join(failed))
 

@@ -159,7 +159,7 @@
     <string name="label_original">원본</string>
     <string name="action_sign_out">로그아웃</string>
     <string name="title_sign_out_confirm">로그아웃하시겠습니까?</string>
-    <string name="msg_sign_out_confirm">다운로드한 곡은 이 휴대폰에 그대로 남아 있으며, 같은 계정으로 다시 로그인하면 복원됩니다.</string>
+    <string name="msg_sign_out_confirm">다운로드한 곡은 이 기기에 그대로 남아 있으며, 같은 계정으로 다시 로그인하면 복원됩니다.</string>
     <string name="action_remove_all">모두 삭제</string>
     <string name="title_remove_all_downloads">모든 다운로드를 삭제하시겠습니까?</string>
     <string name="msg_remove_all_downloads">%s의 공간이 확보됩니다. 곡은 언제든 다시 다운로드할 수 있습니다.</string>
@@ -185,12 +185,12 @@
     <string name="info_resume">앱을 닫을 때 음악이 재생 중이었다면, 앱을 열자마자 바로 다시 재생합니다. 이 옵션을 끄면 플레이어가 마지막으로 듣던 위치에서 일시정지된 상태로 열리므로 한 번만 탭하면 이어서 들을 수 있습니다.</string>
     <string name="info_offline_mode">다운로드한 항목만 사용하며 서버에는 전혀 연결하지 않습니다. Tailscale이 꺼져 있는 등 서버에 연결할 수 없을 때는 앱이 자동으로 이 모드로 전환됩니다.</string>
     <string name="info_scrobble">무엇을 듣는지 서버에 알려 주어 최근 재생과 재생 많은 순이 정확하게 유지되고 재생 횟수가 올라갑니다. 오프라인에서 재생한 기록은 다시 온라인이 되면 전송됩니다.</string>
-    <string name="info_cache">앨범 커버와 라이브러리 페이지를 휴대폰에 저장해 두어 화면이 즉시 열리고 오프라인에서도 둘러볼 수 있습니다. 지워도 안전하며, 둘러보는 동안 다시 채워집니다.</string>
+    <string name="info_cache">앨범 커버와 라이브러리 페이지를 기기에 저장해 두어 화면이 즉시 열리고 오프라인에서도 둘러볼 수 있습니다. 지워도 안전하며, 둘러보는 동안 다시 채워집니다.</string>
     <string name="info_downloads">오프라인에서 들을 수 있도록 저장한 곡입니다. 삭제하면 공간이 확보되며, 곡은 언제든 다시 다운로드할 수 있습니다.</string>
     <string name="info_about">Spinwell은 직접 운영하는 Navidrome 또는 OpenSubsonic 서버를 위한 무료 오픈 소스 플레이어입니다. 광고도, 분석도 없습니다.</string>
     <string name="action_repeat">반복</string>
     <string name="err_no_downloaded_next">서버에 연결할 수 없고, 다음 곡도 다운로드되어 있지 않습니다.</string>
     <string name="err_play_short">이 노래를 재생할 수 없음</string>
-    <string name="err_play_stream">서버가 이 휴대폰에서 재생할 수 있는 오디오를 보내지 않았습니다.</string>
+    <string name="err_play_stream">서버가 이 기기에서 재생할 수 있는 오디오를 보내지 않았습니다.</string>
     <string name="err_play_local">다운로드한 파일을 열 수 없습니다.</string>
 </resources>

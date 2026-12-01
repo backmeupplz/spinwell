@@ -148,7 +148,7 @@
 "label_original": "Original",
 "action_sign_out": "Logga ut",
 "title_sign_out_confirm": "Logga ut?",
-"msg_sign_out_confirm": "Dina nedladdningar ligger kvar på den här telefonen och är tillbaka när du loggar in på samma konto.",
+"msg_sign_out_confirm": "Dina nedladdningar ligger kvar på den här enheten och är tillbaka när du loggar in på samma konto.",
 "action_remove_all": "Ta bort alla",
 "title_remove_all_downloads": "Ta bort alla nedladdningar?",
 "msg_remove_all_downloads": "Det frigör %s. Du kan ladda ner låtar igen när som helst.",
@@ -174,7 +174,7 @@
 "info_resume": "Om musik spelades när appen stängdes startar den igen direkt när du öppnar appen. När det här är av öppnas spelaren där du slutade, pausad, så ett tryck räcker för att fortsätta.",
 "info_offline_mode": "Använd bara det som är nedladdat och kontakta aldrig servern. Appen växlar också hit av sig själv när din server inte går att nå, till exempel när Tailscale är avstängt.",
 "info_scrobble": "Berätta för din server vad du lyssnar på, så att Senast spelat och Mest spelade stämmer och antalet uppspelningar räknas upp. Uppspelningar som gjorts offline skickas när du är online igen.",
-"info_cache": "Albumomslag och biblioteksidor som sparas på din telefon så att skärmar öppnas direkt och du kan bläddra offline. Det är säkert att rensa den; den fylls på igen medan du bläddrar.",
+"info_cache": "Albumomslag och biblioteksidor som sparas på din enhet så att skärmar öppnas direkt och du kan bläddra offline. Det är säkert att rensa den; den fylls på igen medan du bläddrar.",
 "info_downloads": "Låtar som sparats för lyssning offline. När du tar bort dem frigörs utrymmet; du kan ladda ner dem igen när som helst.",
 "info_about": "Spinwell är en gratis spelare med öppen källkod för din egen Navidrome- eller OpenSubsonic-server. Inga annonser, ingen analys.",
 "action_repeat": "Upprepa",
@@ -184,7 +184,7 @@
 "err_needs_https": "Servern kräver en säker anslutning.",
 "err_no_downloaded_next": "Det går inte att nå servern, och ingen nedladdad låt står näst på tur.",
 "err_play_short": "Kunde inte spela låten",
-"err_play_stream": "Servern skickade inget ljud som den här telefonen kan spela upp.",
+"err_play_stream": "Servern skickade inget ljud som den här enheten kan spela upp.",
 "err_play_local": "Den nedladdade filen kan inte öppnas.",
 "label_title": "Titel",
 "label_duration": "Längd",
@@ -193,5 +193,6 @@
 "title_remove_downloads_confirm": "Ta bort nedladdningar?",
 "label_version": "Version",
 "label_source_code": "Källkod",
-"fmt_free_space": "%s ledigt på den här iPhonen"
+"fmt_free_space": "%s ledigt på den här enheten",
+"a11y_play_pause": "Spela upp eller pausa"
 }

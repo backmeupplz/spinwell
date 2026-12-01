@@ -169,7 +169,7 @@
     <string name="label_original">Original</string>
     <string name="action_sign_out">Se déconnecter</string>
     <string name="title_sign_out_confirm">Se déconnecter ?</string>
-    <string name="msg_sign_out_confirm">Vos téléchargements restent sur ce téléphone et reviennent quand vous vous reconnectez au même compte.</string>
+    <string name="msg_sign_out_confirm">Vos téléchargements restent sur cet appareil et reviennent quand vous vous reconnectez au même compte.</string>
     <string name="action_remove_all">Tout supprimer</string>
     <string name="title_remove_all_downloads">Supprimer tous les téléchargements ?</string>
     <string name="msg_remove_all_downloads">Cela libère %s. Vous pourrez retélécharger les titres à tout moment.</string>
@@ -195,12 +195,12 @@
     <string name="info_resume">Si de la musique était en cours de lecture à la fermeture de l’app, elle repart tout de suite à l’ouverture. Quand cette option est désactivée, le lecteur s’ouvre là où vous vous étiez arrêté, en pause, et il suffit de toucher une fois pour continuer.</string>
     <string name="info_offline_mode">N’utilise que ce qui est téléchargé et ne contacte jamais le serveur. L’app bascule aussi toute seule dans ce mode dès que votre serveur est injoignable, par exemple quand Tailscale est désactivé.</string>
     <string name="info_scrobble">Indique à votre serveur ce que vous écoutez, afin que Écoutés récemment et Les plus écoutés restent exacts et que les compteurs de lectures augmentent. Les lectures hors ligne sont envoyées dès que vous êtes de nouveau en ligne.</string>
-    <string name="info_cache">Les pochettes d’albums et les pages de la bibliothèque conservées sur votre téléphone pour que les écrans s’ouvrent instantanément et que vous puissiez parcourir hors ligne. Le vider ne pose aucun problème ; il se remplit de nouveau au fil de votre navigation.</string>
+    <string name="info_cache">Les pochettes d’albums et les pages de la bibliothèque conservées sur votre appareil pour que les écrans s’ouvrent instantanément et que vous puissiez parcourir hors ligne. Le vider ne pose aucun problème ; il se remplit de nouveau au fil de votre navigation.</string>
     <string name="info_downloads">Les titres enregistrés pour l’écoute hors ligne. Les supprimer libère de l’espace ; vous pourrez les retélécharger à tout moment.</string>
     <string name="info_about">Spinwell est un lecteur gratuit et open source pour votre propre serveur Navidrome ou OpenSubsonic. Sans publicité, sans analyse d’audience.</string>
     <string name="action_repeat">Répéter</string>
     <string name="err_no_downloaded_next">Serveur injoignable, et le titre suivant n’est pas téléchargé.</string>
     <string name="err_play_short">Impossible de lire ce morceau</string>
-    <string name="err_play_stream">Le serveur n\'a pas envoyé d\'audio lisible par ce téléphone.</string>
+    <string name="err_play_stream">Le serveur n\'a pas envoyé d\'audio lisible par cet appareil.</string>
     <string name="err_play_local">Le fichier téléchargé ne peut pas être ouvert.</string>
 </resources>

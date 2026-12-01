@@ -619,7 +619,7 @@
   "comment": "Sign-out confirmation dialog title"
  },
  "msg_sign_out_confirm": {
-  "en": "Your downloads stay on this phone and come back when you sign in to the same account.",
+  "en": "Your downloads stay on this device and come back when you sign in to the same account.",
   "comment": "Sign-out confirmation dialog message"
  },
  "action_remove_all": {
@@ -723,7 +723,7 @@
   "comment": "Explanation (i) of Report plays to server"
  },
  "info_cache": {
-  "en": "Album covers and library pages kept on your phone so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse.",
+  "en": "Album covers and library pages kept on your device so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse.",
   "comment": "Explanation (i) of Cache"
  },
  "info_downloads": {
@@ -763,7 +763,7 @@
   "comment": "Mini player line in place of the artist when the current song failed to play"
  },
  "err_play_stream": {
-  "en": "The server didn't send audio this phone can play.",
+  "en": "The server didn't send audio this device can play.",
   "comment": "Player error when a streamed song failed even after asking the server to convert it to MP3"
  },
  "err_play_local": {
@@ -806,7 +806,7 @@
   "only": "ios"
  },
  "fmt_free_space": {
-  "en": "%s free on this iPhone",
+  "en": "%s free on this device",
   "comment": "Footer under Settings Storage; %s is a file size such as 12 GB",
   "only": "ios"
  },
@@ -815,5 +815,10 @@
   "comment": "iOS permission prompt for local network access (Info.plist NSLocalNetworkUsageDescription). \"Spinwell\" and \"Navidrome\" are product names: do not translate",
   "only": "ios",
   "plist": "NSLocalNetworkUsageDescription"
+ },
+ "a11y_play_pause": {
+  "en": "Play or pause",
+  "comment": "iPad hardware keyboard: name of the space bar shortcut in the shortcuts list (hold ⌘); plays or pauses the current song",
+  "only": "ios"
  }
 }

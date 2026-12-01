@@ -159,7 +159,7 @@
     <string name="label_original">Asli</string>
     <string name="action_sign_out">Keluar</string>
     <string name="title_sign_out_confirm">Keluar?</string>
-    <string name="msg_sign_out_confirm">Unduhan Anda tetap ada di ponsel ini dan akan muncul kembali saat Anda masuk ke akun yang sama.</string>
+    <string name="msg_sign_out_confirm">Unduhan Anda tetap ada di perangkat ini dan akan muncul kembali saat Anda masuk ke akun yang sama.</string>
     <string name="action_remove_all">Hapus semua</string>
     <string name="title_remove_all_downloads">Hapus semua unduhan?</string>
     <string name="msg_remove_all_downloads">Ini membebaskan %s. Anda dapat mengunduh lagu lagi kapan saja.</string>
@@ -185,12 +185,12 @@
     <string name="info_resume">Jika musik sedang diputar saat aplikasi ditutup, musik langsung diputar lagi saat Anda membuka aplikasi. Saat dinonaktifkan, pemutar terbuka di posisi terakhir Anda dalam keadaan dijeda, sehingga satu ketukan cukup untuk melanjutkan.</string>
     <string name="info_offline_mode">Hanya memakai yang sudah diunduh dan tidak pernah menghubungi server. Aplikasi juga beralih ke mode ini dengan sendirinya setiap kali server Anda tidak dapat dijangkau, misalnya saat Tailscale mati.</string>
     <string name="info_scrobble">Memberi tahu server Anda apa yang Anda dengarkan, agar Baru diputar dan Paling sering diputar tetap akurat dan jumlah pemutaran bertambah. Pemutaran saat offline dikirim setelah Anda kembali online.</string>
-    <string name="info_cache">Sampul album dan halaman pustaka yang disimpan di ponsel Anda agar layar terbuka seketika dan Anda bisa menjelajah secara offline. Mengosongkannya aman; cache terisi lagi saat Anda menjelajah.</string>
+    <string name="info_cache">Sampul album dan halaman pustaka yang disimpan di perangkat Anda agar layar terbuka seketika dan Anda bisa menjelajah secara offline. Mengosongkannya aman; cache terisi lagi saat Anda menjelajah.</string>
     <string name="info_downloads">Lagu yang disimpan untuk didengarkan secara offline. Menghapusnya membebaskan ruang; Anda dapat mengunduhnya lagi kapan saja.</string>
     <string name="info_about">Spinwell adalah pemutar gratis dan open source untuk server Navidrome atau OpenSubsonic milik Anda sendiri. Tanpa iklan, tanpa analitik.</string>
     <string name="action_repeat">Ulangi</string>
     <string name="err_no_downloaded_next">Tidak dapat terhubung ke server, dan lagu berikutnya belum diunduh.</string>
     <string name="err_play_short">Lagu ini tidak dapat diputar</string>
-    <string name="err_play_stream">Server tidak mengirim audio yang dapat diputar ponsel ini.</string>
+    <string name="err_play_stream">Server tidak mengirim audio yang dapat diputar perangkat ini.</string>
     <string name="err_play_local">File yang diunduh tidak dapat dibuka.</string>
 </resources>

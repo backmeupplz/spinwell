@@ -148,7 +148,7 @@
 "label_original": "Originale",
 "action_sign_out": "Esci",
 "title_sign_out_confirm": "Vuoi uscire?",
-"msg_sign_out_confirm": "I tuoi download restano su questo telefono e tornano disponibili quando accedi di nuovo allo stesso account.",
+"msg_sign_out_confirm": "I tuoi download restano su questo dispositivo e tornano disponibili quando accedi di nuovo allo stesso account.",
 "action_remove_all": "Rimuovi tutto",
 "title_remove_all_downloads": "Rimuovere tutti i download?",
 "msg_remove_all_downloads": "Libererai %s. Potrai scaricare di nuovo i brani quando vuoi.",
@@ -174,7 +174,7 @@
 "info_resume": "Se la musica era in riproduzione quando l’app è stata chiusa, riparte subito all’apertura. Quando è disattivato, il player si apre dove l’avevi lasciato, in pausa, così basta un tocco per continuare.",
 "info_offline_mode": "Usa solo ciò che è stato scaricato e non contatta mai il server. L’app passa a questa modalità anche da sola ogni volta che il server non è raggiungibile, ad esempio quando Tailscale è spento.",
 "info_scrobble": "Dice al tuo server cosa ascolti, così Ascoltati di recente e Più ascoltati restano accurati e i conteggi delle riproduzioni aumentano. Gli ascolti fatti offline vengono inviati appena torni online.",
-"info_cache": "Le copertine degli album e le pagine della libreria conservate sul tuo telefono, così le schermate si aprono subito e puoi sfogliare offline. Svuotarla è sicuro; si riempie di nuovo mentre navighi.",
+"info_cache": "Le copertine degli album e le pagine della libreria conservate sul tuo dispositivo, così le schermate si aprono subito e puoi sfogliare offline. Svuotarla è sicuro; si riempie di nuovo mentre navighi.",
 "info_downloads": "I brani salvati per l’ascolto offline. Rimuoverli libera spazio; puoi scaricarli di nuovo quando vuoi.",
 "info_about": "Spinwell è un player gratuito e open source per il tuo server Navidrome o OpenSubsonic. Niente pubblicità, niente analytics.",
 "action_repeat": "Ripeti",
@@ -184,7 +184,7 @@
 "err_needs_https": "Questo server richiede una connessione sicura.",
 "err_no_downloaded_next": "Impossibile raggiungere il server e il brano successivo non è scaricato.",
 "err_play_short": "Impossibile riprodurre questo brano",
-"err_play_stream": "Il server non ha inviato audio riproducibile da questo telefono.",
+"err_play_stream": "Il server non ha inviato audio riproducibile da questo dispositivo.",
 "err_play_local": "Impossibile aprire il file scaricato.",
 "label_title": "Titolo",
 "label_duration": "Durata",
@@ -193,5 +193,6 @@
 "title_remove_downloads_confirm": "Rimuovere i download?",
 "label_version": "Versione",
 "label_source_code": "Codice sorgente",
-"fmt_free_space": "%s liberi su questo iPhone"
+"fmt_free_space": "%s liberi su questo dispositivo",
+"a11y_play_pause": "Riproduci o metti in pausa"
 }

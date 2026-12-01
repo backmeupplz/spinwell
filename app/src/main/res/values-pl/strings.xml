@@ -174,7 +174,7 @@
     <string name="label_original">Oryginał</string>
     <string name="action_sign_out">Wyloguj się</string>
     <string name="title_sign_out_confirm">Wylogować się?</string>
-    <string name="msg_sign_out_confirm">Pobrane utwory zostają na tym telefonie i wrócą, gdy zalogujesz się na to samo konto.</string>
+    <string name="msg_sign_out_confirm">Pobrane utwory zostają na tym urządzeniu i wrócą, gdy zalogujesz się na to samo konto.</string>
     <string name="action_remove_all">Usuń wszystkie</string>
     <string name="title_remove_all_downloads">Usunąć wszystkie pobrane?</string>
     <string name="msg_remove_all_downloads">Zwolni to %s. Utwory możesz pobrać ponownie w dowolnej chwili.</string>
@@ -200,12 +200,12 @@
     <string name="info_resume">Jeśli muzyka grała w chwili zamknięcia aplikacji, po jej otwarciu zacznie grać od razu. Gdy ta opcja jest wyłączona, odtwarzacz otwiera się w miejscu, w którym skończyłeś, wstrzymany, więc wystarczy jedno dotknięcie, aby kontynuować.</string>
     <string name="info_offline_mode">Korzystaj tylko z pobranych utworów i nigdy nie łącz się z serwerem. Aplikacja przełącza się na ten tryb także sama, gdy Twój serwer jest nieosiągalny, na przykład gdy Tailscale jest wyłączony.</string>
     <string name="info_scrobble">Informuj serwer, czego słuchasz, aby Ostatnio odtwarzane i Najczęściej odtwarzane były dokładne, a liczniki odtworzeń rosły. Odtworzenia offline zostaną wysłane, gdy wrócisz online.</string>
-    <string name="info_cache">Okładki albumów i strony biblioteki przechowywane na telefonie, dzięki czemu ekrany otwierają się natychmiast i możesz przeglądać bibliotekę offline. Wyczyszczenie jest bezpieczne, bo pamięć wypełnia się ponownie podczas przeglądania.</string>
+    <string name="info_cache">Okładki albumów i strony biblioteki przechowywane na urządzeniu, dzięki czemu ekrany otwierają się natychmiast i możesz przeglądać bibliotekę offline. Wyczyszczenie jest bezpieczne, bo pamięć wypełnia się ponownie podczas przeglądania.</string>
     <string name="info_downloads">Utwory zapisane do słuchania offline. Usunięcie ich zwalnia miejsce, a pobrać je ponownie możesz w dowolnej chwili.</string>
     <string name="info_about">Spinwell to darmowy odtwarzacz o otwartym kodzie dla Twojego własnego serwera Navidrome lub OpenSubsonic. Bez reklam i analityki.</string>
     <string name="action_repeat">Powtarzaj</string>
     <string name="err_no_downloaded_next">Nie można połączyć się z serwerem, a następny utwór nie jest pobrany.</string>
     <string name="err_play_short">Nie udało się odtworzyć utworu</string>
-    <string name="err_play_stream">Serwer nie wysłał dźwięku, który ten telefon może odtworzyć.</string>
+    <string name="err_play_stream">Serwer nie wysłał dźwięku, który to urządzenie może odtworzyć.</string>
     <string name="err_play_local">Nie można otworzyć pobranego pliku.</string>
 </resources>

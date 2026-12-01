@@ -165,7 +165,7 @@
     <string name="label_original">Original</string>
     <string name="action_sign_out">Sign out</string>
     <string name="title_sign_out_confirm">Sign out?</string>
-    <string name="msg_sign_out_confirm">Your downloads stay on this phone and come back when you sign in to the same account.</string>
+    <string name="msg_sign_out_confirm">Your downloads stay on this device and come back when you sign in to the same account.</string>
     <string name="action_remove_all">Remove all</string>
     <string name="title_remove_all_downloads">Remove all downloads?</string>
     <string name="msg_remove_all_downloads">This frees %s. You can download songs again any time.</string>
@@ -191,12 +191,12 @@
     <string name="info_resume">If music was playing when the app was closed, start it again right away when you open the app. When this is off, the player opens where you left off, paused, so one tap continues.</string>
     <string name="info_offline_mode">Use only what\'s downloaded and never contact the server. The app also switches to this by itself whenever your server can\'t be reached, for example when Tailscale is off.</string>
     <string name="info_scrobble">Tell your server what you listen to, so Recently played and Most played stay accurate and play counts go up. Plays made offline are sent once you\'re back online.</string>
-    <string name="info_cache">Album covers and library pages kept on your phone so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse.</string>
+    <string name="info_cache">Album covers and library pages kept on your device so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse.</string>
     <string name="info_downloads">Songs saved for offline listening. Removing them frees the space; you can download them again any time.</string>
     <string name="info_about">Spinwell is a free, open source player for your own Navidrome or OpenSubsonic server. No ads, no analytics.</string>
     <string name="action_repeat">Repeat</string>
     <string name="err_no_downloaded_next">Can\'t reach the server, and no downloaded song is next.</string>
     <string name="err_play_short">Couldn\'t play this song</string>
-    <string name="err_play_stream">The server didn\'t send audio this phone can play.</string>
+    <string name="err_play_stream">The server didn\'t send audio this device can play.</string>
     <string name="err_play_local">The downloaded file can\'t be opened.</string>
 </resources>

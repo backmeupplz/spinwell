@@ -164,7 +164,7 @@
     <string name="label_original">Original</string>
     <string name="action_sign_out">Abmelden</string>
     <string name="title_sign_out_confirm">Abmelden?</string>
-    <string name="msg_sign_out_confirm">Deine Downloads bleiben auf diesem Handy und sind wieder da, sobald du dich mit demselben Konto anmeldest.</string>
+    <string name="msg_sign_out_confirm">Deine Downloads bleiben auf diesem Gerät und sind wieder da, sobald du dich mit demselben Konto anmeldest.</string>
     <string name="action_remove_all">Alle entfernen</string>
     <string name="title_remove_all_downloads">Alle Downloads entfernen?</string>
     <string name="msg_remove_all_downloads">Dadurch werden %s frei. Du kannst Songs jederzeit wieder herunterladen.</string>
@@ -190,12 +190,12 @@
     <string name="info_resume">Lief beim Schließen der App Musik, startet sie beim Öffnen sofort wieder. Ist das aus, öffnet sich der Player an der Stelle, an der du aufgehört hast, pausiert, sodass ein Tippen genügt, um weiterzuhören.</string>
     <string name="info_offline_mode">Nutze nur das Heruntergeladene und kontaktiere den Server nie. Die App wechselt auch von selbst in diesen Modus, wenn dein Server nicht erreichbar ist, zum Beispiel wenn Tailscale aus ist.</string>
     <string name="info_scrobble">Teile deinem Server mit, was du hörst, damit „Zuletzt gehört“ und „Meistgespielt“ stimmen und die Wiedergabezähler steigen. Offline gespielte Titel werden gesendet, sobald du wieder online bist.</string>
-    <string name="info_cache">Albumcover und Bibliotheksseiten, die auf deinem Handy gespeichert werden, damit Bildschirme sofort öffnen und du auch offline stöbern kannst. Du kannst ihn bedenkenlos leeren; er füllt sich beim Stöbern wieder.</string>
+    <string name="info_cache">Albumcover und Bibliotheksseiten, die auf deinem Gerät gespeichert werden, damit Bildschirme sofort öffnen und du auch offline stöbern kannst. Du kannst ihn bedenkenlos leeren; er füllt sich beim Stöbern wieder.</string>
     <string name="info_downloads">Songs, die für das Hören ohne Verbindung gespeichert sind. Wenn du sie entfernst, wird der Speicher frei; du kannst sie jederzeit wieder herunterladen.</string>
     <string name="info_about">Spinwell ist ein kostenloser Open-Source-Player für deinen eigenen Navidrome- oder OpenSubsonic-Server. Keine Werbung, keine Analysen.</string>
     <string name="action_repeat">Wiederholen</string>
     <string name="err_no_downloaded_next">Der Server ist nicht erreichbar, und der nächste Song ist nicht heruntergeladen.</string>
     <string name="err_play_short">Song konnte nicht abgespielt werden</string>
-    <string name="err_play_stream">Der Server hat kein Audio gesendet, das dieses Telefon abspielen kann.</string>
+    <string name="err_play_stream">Der Server hat kein Audio gesendet, das dieses Gerät abspielen kann.</string>
     <string name="err_play_local">Die heruntergeladene Datei lässt sich nicht öffnen.</string>
 </resources>

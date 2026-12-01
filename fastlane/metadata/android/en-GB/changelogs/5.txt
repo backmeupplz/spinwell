@@ -1,0 +1,1 @@
+Spinwell now feels at home on big screens. On iPad, tablets and unfolded foldables you get a sidebar or navigation rail, and album pages and the full player make use of the extra width, with the player in two columns in landscape. On iPad the space bar plays and pauses while ⌘← and ⌘→ skip.

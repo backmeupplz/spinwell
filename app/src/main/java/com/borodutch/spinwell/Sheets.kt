@@ -135,11 +135,9 @@ private fun androidx.compose.foundation.lazy.LazyItemScope.QueueRow(item: QItem,
         }
     }
     if (!handle) { Box(Modifier) { body() }; return }
-    val state = rememberSwipeToDismissBoxState(confirmValueChange = { v ->
-        if (v == SwipeToDismissBoxValue.EndToStart) { Audio.removeAt(Audio.q.items.indexOfFirst { it.key == item.key }); true } else false
-    })
+    val (state, touch) = rememberSwipe { Audio.removeAt(Audio.q.items.indexOfFirst { it.key == item.key }); true }
     SwipeToDismissBox(
-        state, modifier = if (dragging) Modifier.zIndex(1f).graphicsLayer { translationY = offset } else Modifier.animateItem(),
+        state, modifier = touch.then(if (dragging) Modifier.zIndex(1f).graphicsLayer { translationY = offset } else Modifier.animateItem()),
         enableDismissFromStartToEnd = false,
         backgroundContent = { Box(Modifier.fillMaxSize().background(Color(0xFF7A1F2B)).padding(end = 24.dp), contentAlignment = Alignment.CenterEnd) { Glyph(Ic.Delete, Color.White) } },
     ) { body() }

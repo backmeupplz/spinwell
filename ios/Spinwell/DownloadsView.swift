@@ -68,7 +68,7 @@ struct DownloadsView: View {
             Section { Color.clear.frame(height: 60).listRowBackground(Color.clear) }
         }
         .listStyle(.plain)
-        .navigationTitle("Downloads").navigationBarTitleDisplayMode(.inline)
+        .readable().navigationTitle("Downloads").navigationBarTitleDisplayMode(.inline)
         .animation(.smooth, value: d.state.songs.count)
         .animation(.smooth, value: d.state.pinned.count)
     }

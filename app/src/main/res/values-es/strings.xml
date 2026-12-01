@@ -169,7 +169,7 @@
     <string name="label_original">Original</string>
     <string name="action_sign_out">Cerrar sesión</string>
     <string name="title_sign_out_confirm">¿Cerrar sesión?</string>
-    <string name="msg_sign_out_confirm">Tus descargas se quedan en este teléfono y vuelven cuando inicies sesión con la misma cuenta.</string>
+    <string name="msg_sign_out_confirm">Tus descargas se quedan en este dispositivo y vuelven cuando inicies sesión con la misma cuenta.</string>
     <string name="action_remove_all">Eliminar todo</string>
     <string name="title_remove_all_downloads">¿Eliminar todas las descargas?</string>
     <string name="msg_remove_all_downloads">Esto libera %s. Puedes volver a descargar canciones cuando quieras.</string>
@@ -195,12 +195,12 @@
     <string name="info_resume">Si estaba sonando música cuando se cerró la app, vuelve a reproducirla enseguida al abrirla. Si está desactivado, el reproductor se abre donde lo dejaste, en pausa, y con un toque continúa.</string>
     <string name="info_offline_mode">Usa solo lo descargado y no contacta nunca con el servidor. La app también cambia a este modo por sí sola cuando no se puede acceder a tu servidor, por ejemplo si Tailscale está apagado.</string>
     <string name="info_scrobble">Le cuenta a tu servidor lo que escuchas, para que Escuchado recientemente y Más escuchados sean exactos y suba el número de reproducciones. Las reproducciones sin conexión se envían cuando vuelves a estar en línea.</string>
-    <string name="info_cache">Portadas de álbumes y páginas de la biblioteca guardadas en tu teléfono para que las pantallas abran al instante y puedas explorar sin conexión. Borrarla es seguro; se vuelve a llenar mientras exploras.</string>
+    <string name="info_cache">Portadas de álbumes y páginas de la biblioteca guardadas en tu dispositivo para que las pantallas abran al instante y puedas explorar sin conexión. Borrarla es seguro; se vuelve a llenar mientras exploras.</string>
     <string name="info_downloads">Canciones guardadas para escucharlas sin conexión. Al eliminarlas se libera el espacio; puedes volver a descargarlas cuando quieras.</string>
     <string name="info_about">Spinwell es un reproductor gratuito y de código abierto para tu propio servidor Navidrome u OpenSubsonic. Sin anuncios, sin analíticas.</string>
     <string name="action_repeat">Repetir</string>
     <string name="err_no_downloaded_next">No se puede acceder al servidor y la siguiente canción no está descargada.</string>
     <string name="err_play_short">No se pudo reproducir esta canción</string>
-    <string name="err_play_stream">El servidor no envió audio que este teléfono pueda reproducir.</string>
+    <string name="err_play_stream">El servidor no envió audio que este dispositivo pueda reproducir.</string>
     <string name="err_play_local">No se puede abrir el archivo descargado.</string>
 </resources>

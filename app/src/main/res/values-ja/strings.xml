@@ -159,7 +159,7 @@
     <string name="label_original">オリジナル</string>
     <string name="action_sign_out">ログアウト</string>
     <string name="title_sign_out_confirm">ログアウトしますか？</string>
-    <string name="msg_sign_out_confirm">ダウンロード済みの曲はこのスマートフォンに残り、同じアカウントでログインすると元に戻ります。</string>
+    <string name="msg_sign_out_confirm">ダウンロード済みの曲はこのデバイスに残り、同じアカウントでログインすると元に戻ります。</string>
     <string name="action_remove_all">すべて削除</string>
     <string name="title_remove_all_downloads">すべてのダウンロードを削除しますか？</string>
     <string name="msg_remove_all_downloads">%sの空き容量が増えます。曲はいつでもまたダウンロードできます。</string>
@@ -185,7 +185,7 @@
     <string name="info_resume">アプリを閉じたときに音楽が再生中だった場合、アプリを開いたらすぐに再生を再開します。オフにすると、プレーヤーは前回の続きの位置で一時停止した状態で開くので、1回タップするだけで再生を続けられます。</string>
     <string name="info_offline_mode">ダウンロード済みのものだけを使い、サーバーには一切接続しません。Tailscaleがオフのときなど、サーバーに接続できない場合は、アプリが自動的にこのモードに切り替わります。</string>
     <string name="info_scrobble">聴いた曲をサーバーに送信して、「最近再生した曲」や「再生回数順」を正確に保ち、再生回数を増やします。オフラインで再生した分は、オンラインに戻ったときに送信されます。</string>
-    <string name="info_cache">アルバムのカバーやライブラリのページをスマートフォンに保存しておくことで、画面がすぐに開き、オフラインでも閲覧できます。消去しても問題はなく、閲覧するにつれて再び蓄積されます。</string>
+    <string name="info_cache">アルバムのカバーやライブラリのページをデバイスに保存しておくことで、画面がすぐに開き、オフラインでも閲覧できます。消去しても問題はなく、閲覧するにつれて再び蓄積されます。</string>
     <string name="info_downloads">オフラインで聴くために保存した曲です。削除すると容量が空きます。曲はいつでもまたダウンロードできます。</string>
     <string name="info_about">Spinwellは、ご自身のNavidromeまたはOpenSubsonicサーバー向けの、無料のオープンソースプレーヤーです。広告も分析もありません。</string>
     <string name="action_repeat">リピート</string>

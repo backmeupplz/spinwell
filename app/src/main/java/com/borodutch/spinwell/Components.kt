@@ -22,6 +22,9 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -217,6 +220,40 @@ fun ArtistChip(a: Artist, onClick: () -> Unit) = Column(Modifier.width(88.dp).pr
     Text(a.name, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
 }
 
+/**
+ * A swipe-to-dismiss state whose end-to-start action ([onSwiped], returning whether the row stays dismissed) runs only for a real
+ * swipe. When a fold or resize changes a row's width, Material's box can settle as swiped on its own, which would download or
+ * remove every visible row: such a settle, with no touch behind it, is ignored and undone. Put the returned modifier on the box.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun rememberSwipe(threshold: (Float) -> Float = SwipeToDismissBoxDefaults.positionalThreshold, onSwiped: () -> Boolean): Pair<SwipeToDismissBoxState, Modifier> {
+    // finger down (1/0), when the last one lifted, this touch's answer (0 none yet, 1 stay, 2 dismissed): Material asks on every
+    // move past the threshold, and one swipe must run the action once
+    val touch = remember { longArrayOf(0L, 0L, 0L) }
+    val swiped by rememberUpdatedState(onSwiped) // the state keeps its first lambda: a reused row must act on its current song
+    fun real() = touch[0] == 1L || android.os.SystemClock.uptimeMillis() - touch[1] < 1500 // a swipe settles after the finger lifts
+    val state = rememberSwipeToDismissBoxState(positionalThreshold = threshold, confirmValueChange = { v ->
+        when {
+            v == SwipeToDismissBoxValue.Settled -> true // going back is always fine (reset() below relies on it)
+            v != SwipeToDismissBoxValue.EndToStart || !real() -> false
+            touch[2] != 0L -> touch[2] == 2L
+            else -> swiped().also { touch[2] = if (it) 2L else 1L }
+        }
+    })
+    LaunchedEffect(state) {
+        snapshotFlow { state.currentValue }.collect { if (it != SwipeToDismissBoxValue.Settled && !real()) state.reset() }
+    }
+    val mod = Modifier.pointerInput(Unit) {
+        awaitEachGesture {
+            awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial); touch[0] = 1L; touch[2] = 0L
+            do { val e = awaitPointerEvent(PointerEventPass.Initial) } while (e.changes.any { it.pressed })
+            touch[0] = 0L; touch[1] = android.os.SystemClock.uptimeMillis()
+        }
+    }
+    return state to mod
+}
+
 /** download a song, or remove it when it's already saved (swipe action, menu) */
 fun toggleSongDownload(song: Song) {
     if (Downloads.has(song.id) || Downloads.queue.any { it.id == song.id }) Downloads.removeSong(song.id)
@@ -237,12 +274,9 @@ fun SongRow(
     val haptic = LocalHapticFeedback.current
     val saved = Downloads.has(song.id) || Downloads.queue.any { it.id == song.id }
     // swipe left to download (or remove); the row springs back, its download state icon shows what happened
-    val swipe = rememberSwipeToDismissBoxState(positionalThreshold = { it * 0.3f }, confirmValueChange = { v ->
-        if (v == SwipeToDismissBoxValue.EndToStart) { haptic.performHapticFeedback(HapticFeedbackType.LongPress); toggleSongDownload(song) }
-        false
-    })
+    val (swipe, touch) = rememberSwipe({ it * 0.3f }) { haptic.performHapticFeedback(HapticFeedbackType.LongPress); toggleSongDownload(song); false }
     SwipeToDismissBox(
-        swipe, modifier = modifier, enableDismissFromStartToEnd = false, enableDismissFromEndToStart = !locked || saved,
+        swipe, modifier = modifier.then(touch), enableDismissFromStartToEnd = false, enableDismissFromEndToStart = !locked || saved,
         backgroundContent = {
             Row(Modifier.fillMaxSize().background(Accent.copy(alpha = 0.18f)).padding(end = 20.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.End) {
                 Text(stringResource(if (saved) R.string.action_remove_download else R.string.action_download), color = Accent, style = MaterialTheme.typography.labelLarge)

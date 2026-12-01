@@ -42,7 +42,7 @@ struct Stack<Root: View>: View {
                     case .album(let id, let src): AlbumPage(id: id).safeAreaInset(edge: .top, spacing: 0) { OfflineBanner() }.zoomDestination(src, ns)
                     case .playlist(let id, let src): PlaylistPage(id: id).safeAreaInset(edge: .top, spacing: 0) { OfflineBanner() }.zoomDestination(src, ns)
                     case .artist(let id, let src): ArtistPage(id: id).zoomDestination(src, ns)
-                    case .favorites: FavoritesView().navigationTitle("Favorites").navigationBarTitleDisplayMode(.inline)
+                    case .favorites: FavoritesView().readable().navigationTitle("Favorites").navigationBarTitleDisplayMode(.inline)
                     case .settings: SettingsView()
                     case .genre(let g): Text(g)
                     }
@@ -128,6 +128,7 @@ struct AlbumCard: View {
             .opacity(dim ? 0.4 : 1)
         }
         .buttonStyle(Press())
+        .hoverEffect(.lift) // iPad pointer
     }
 }
 
@@ -189,3 +190,22 @@ struct PlayRow: View {
 
 /// Tracking for small caps labels; cursive scripts (Arabic) and conjunct scripts must not be spaced out or their letters disconnect.
 func caps(_ v: CGFloat) -> CGFloat { ["ar", "hi", "th"].contains(Locale.current.language.languageCode?.identifier) ? 0 : v }
+
+/// Insets a scrolling screen so its content stays at most `width` wide in a wider window (iPad, iPhone Duo inner display) while it
+/// still scrolls edge to edge. Phones are narrower than any width used here, so this adds nothing there. Always applied (only the
+/// amount changes), so folding or resizing keeps the view's identity and its state.
+struct Readable: ViewModifier {
+    let width: CGFloat
+    @State private var inset: CGFloat = 0
+    func body(content: Content) -> some View {
+        content.safeAreaPadding(.horizontal, inset)
+            .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { inset = max(0, ($0 - width) / 2) }
+    }
+}
+
+extension View {
+    func readable(_ width: CGFloat = 720) -> some View { modifier(Readable(width: width)) }
+}
+
+/// Room for a two-column layout (iPad, iPhone Duo inner display): the window's own width, never the device or its idiom.
+let wideWidth: CGFloat = 700

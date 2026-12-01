@@ -1,4 +1,5 @@
 # python3 scripts/shots/compose_ios.py <raw dir> [locale ...]   (run from the repo root, after ios/store-shots.sh)
+# IPAD=1 composes the 13" iPad shots instead (ios/store-shots.sh on an iPad Pro 13-inch): 2064x2752, into ipad-13/.
 # Puts each raw iPhone shot (<raw dir>/<app language>/<n>-<name>.png, n = 1 to 6) under its locale's caption
 # (`## Screenshot captions` in appstore/<locale>/listing.md, en-US in appstore/listing.md) in one headless Chrome, and checks
 # every frame's layout in the page: the caption takes at most two lines, and every box stays 24 px or more from the edges
@@ -13,7 +14,8 @@ raw = os.path.abspath(sys.argv[1])
 repo = os.getcwd()
 work = tempfile.mkdtemp(prefix='shots-frames-')
 QUALITY = 82
-W, H = 1320, 2868  # iPhone 6.9"
+W, H = (2064, 2752) if os.environ.get('IPAD') == '1' else (1320, 2868)  # 13" iPad or iPhone 6.9"
+SUB = 'ipad-13' if os.environ.get('IPAD') == '1' else ''  # appstore/screenshots/<locale>/<SUB>: listings.py's display folders
 # App Store locale -> (app language, Google Play code)
 LOCALES = {
     'en-US': ('en', 'en-US'), 'en-GB': ('en', 'en-GB'), 'de-DE': ('de', 'de-DE'), 'fr-FR': ('fr', 'fr-FR'), 'es-ES': ('es', 'es-ES'),
@@ -89,7 +91,7 @@ def jobs():
         rtl = ui == 'ar'
         for n in range(1, 7):
             img = (glob.glob(os.path.join(raw, ui, f'{n}-*.png')) or [os.path.join(raw, ui, f'{n}-?.png')])[0]
-            yield os.path.join(repo, 'appstore/screenshots', loc, f'{n}.jpg'), shot_frame(loc, rtl, captions[n - 1], img), img
+            yield os.path.join(repo, 'appstore/screenshots', loc, SUB, f'{n}.jpg'), shot_frame(loc, rtl, captions[n - 1], img), img
 
 
 # The width of an element's widest line. A line can be several runs (a number in Arabic text is its own left-to-right

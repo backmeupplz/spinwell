@@ -164,7 +164,7 @@
     <string name="label_original">Orijinal</string>
     <string name="action_sign_out">Çıkış yap</string>
     <string name="title_sign_out_confirm">Çıkış yapılsın mı?</string>
-    <string name="msg_sign_out_confirm">İndirdiklerin bu telefonda kalır ve aynı hesapla tekrar giriş yaptığında geri gelir.</string>
+    <string name="msg_sign_out_confirm">İndirdiklerin bu cihazda kalır ve aynı hesapla tekrar giriş yaptığında geri gelir.</string>
     <string name="action_remove_all">Tümünü kaldır</string>
     <string name="title_remove_all_downloads">Tüm indirmeler kaldırılsın mı?</string>
     <string name="msg_remove_all_downloads">Bu işlem %s yer açar. Şarkıları istediğin zaman tekrar indirebilirsin.</string>
@@ -190,12 +190,12 @@
     <string name="info_resume">Uygulama kapatıldığında müzik çalıyorsa, uygulamayı açtığında hemen yeniden başlatır. Bu kapalıyken oynatıcı kaldığın yerde duraklatılmış olarak açılır, tek dokunuşla devam edersin.</string>
     <string name="info_offline_mode">Yalnızca indirilenleri kullanır ve sunucuyla hiç iletişime geçmez. Sunucuna ulaşılamadığında, örneğin Tailscale kapalıyken, uygulama da kendiliğinden bu moda geçer.</string>
     <string name="info_scrobble">Sunucuna ne dinlediğini bildirir; böylece Son çalınanlar ve En çok dinlenen doğru kalır ve dinlenme sayıları artar. Çevrimdışıyken yapılan dinlemeler tekrar çevrimiçi olduğunda gönderilir.</string>
-    <string name="info_cache">Ekranların anında açılması ve çevrimdışıyken gezebilmen için telefonunda tutulan albüm kapakları ve kitaplık sayfaları. Temizlemek güvenlidir; gezindikçe yeniden dolar.</string>
+    <string name="info_cache">Ekranların anında açılması ve çevrimdışıyken gezebilmen için cihazında tutulan albüm kapakları ve kitaplık sayfaları. Temizlemek güvenlidir; gezindikçe yeniden dolar.</string>
     <string name="info_downloads">Çevrimdışı dinlemek için kaydedilen şarkılar. Kaldırmak yer açar; istediğin zaman tekrar indirebilirsin.</string>
     <string name="info_about">Spinwell, kendi Navidrome veya OpenSubsonic sunucun için ücretsiz, açık kaynaklı bir oynatıcıdır. Reklam yok, analiz yok.</string>
     <string name="action_repeat">Tekrarla</string>
     <string name="err_no_downloaded_next">Sunucuya ulaşılamıyor ve sıradaki şarkı indirilmemiş.</string>
     <string name="err_play_short">Bu şarkı çalınamadı</string>
-    <string name="err_play_stream">Sunucu bu telefonun çalabileceği bir ses göndermedi.</string>
+    <string name="err_play_stream">Sunucu bu cihazın çalabileceği bir ses göndermedi.</string>
     <string name="err_play_local">İndirilen dosya açılamıyor.</string>
 </resources>

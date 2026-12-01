@@ -1,140 +1,140 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%@ free on this iPhone" : {
+    "%@ free on this device" : {
       "comment" : "Footer under Settings Storage; %s is a file size such as 12 GB",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ متاحة على هذا iPhone"
+            "value" : "%@ متاحة على هذا الجهاز"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ frei auf diesem iPhone"
+            "value" : "%@ frei auf diesem Gerät"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ free on this iPhone"
+            "value" : "%@ free on this device"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ libres en este iPhone"
+            "value" : "%@ libres en este dispositivo"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ disponibles sur cet iPhone"
+            "value" : "%@ disponibles sur cet appareil"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "इस iPhone पर %@ खाली"
+            "value" : "इस डिवाइस पर %@ खाली"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ tersisa di iPhone ini"
+            "value" : "%@ tersisa di perangkat ini"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ liberi su questo iPhone"
+            "value" : "%@ liberi su questo dispositivo"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このiPhoneの空き容量: %@"
+            "value" : "このデバイスの空き容量: %@"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 iPhone의 여유 공간 %@"
+            "value" : "이 기기의 여유 공간 %@"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ vrij op deze iPhone"
+            "value" : "%@ vrij op dit apparaat"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wolne miejsce na tym iPhonie: %@"
+            "value" : "Wolne miejsce na tym urządzeniu: %@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ livres neste iPhone"
+            "value" : "%@ livres neste dispositivo"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ livres neste iPhone"
+            "value" : "%@ livres neste dispositivo"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Свободно на этом iPhone: %@"
+            "value" : "Свободно на этом устройстве: %@"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ ledigt på den här iPhonen"
+            "value" : "%@ ledigt på den här enheten"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ว่าง %@ บน iPhone เครื่องนี้"
+            "value" : "ว่าง %@ บนอุปกรณ์นี้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu iPhone'da %@ boş"
+            "value" : "Bu cihazda %@ boş"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вільно %@ на цьому iPhone"
+            "value" : "Вільно %@ на цьому пристрої"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Còn trống %@ trên iPhone này"
+            "value" : "Còn trống %@ trên thiết bị này"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此 iPhone 上还有 %@ 可用空间"
+            "value" : "此设备上还有 %@ 可用空间"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "這部 iPhone 上還有 %@ 可用空間"
+            "value" : "這部裝置上還有 %@ 可用空間"
           }
         }
       }
@@ -4127,140 +4127,140 @@
         }
       }
     },
-    "Album covers and library pages kept on your phone so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse." : {
+    "Album covers and library pages kept on your device so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse." : {
       "comment" : "Explanation (i) of Cache",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أغلفة الألبومات وصفحات المكتبة المحفوظة على هاتفك لتُفتح الشاشات فورًا ويمكنك التصفح دون اتصال. مسحها آمن، وتمتلئ من جديد أثناء التصفح."
+            "value" : "أغلفة الألبومات وصفحات المكتبة المحفوظة على جهازك لتُفتح الشاشات فورًا ويمكنك التصفح دون اتصال. مسحها آمن، وتمتلئ من جديد أثناء التصفح."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Albumcover und Bibliotheksseiten, die auf deinem Handy gespeichert werden, damit Bildschirme sofort öffnen und du auch offline stöbern kannst. Du kannst ihn bedenkenlos leeren; er füllt sich beim Stöbern wieder."
+            "value" : "Albumcover und Bibliotheksseiten, die auf deinem Gerät gespeichert werden, damit Bildschirme sofort öffnen und du auch offline stöbern kannst. Du kannst ihn bedenkenlos leeren; er füllt sich beim Stöbern wieder."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Album covers and library pages kept on your phone so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse."
+            "value" : "Album covers and library pages kept on your device so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Portadas de álbumes y páginas de la biblioteca guardadas en tu teléfono para que las pantallas abran al instante y puedas explorar sin conexión. Borrarla es seguro; se vuelve a llenar mientras exploras."
+            "value" : "Portadas de álbumes y páginas de la biblioteca guardadas en tu dispositivo para que las pantallas abran al instante y puedas explorar sin conexión. Borrarla es seguro; se vuelve a llenar mientras exploras."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les pochettes d’albums et les pages de la bibliothèque conservées sur votre téléphone pour que les écrans s’ouvrent instantanément et que vous puissiez parcourir hors ligne. Le vider ne pose aucun problème ; il se remplit de nouveau au fil de votre navigation."
+            "value" : "Les pochettes d’albums et les pages de la bibliothèque conservées sur votre appareil pour que les écrans s’ouvrent instantanément et que vous puissiez parcourir hors ligne. Le vider ne pose aucun problème ; il se remplit de nouveau au fil de votre navigation."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "एल्बम कवर और लाइब्रेरी के पेज आपके फ़ोन पर रखे जाते हैं ताकि स्क्रीन तुरंत खुलें और आप ऑफ़लाइन भी ब्राउज़ कर सकें। इसे साफ़ करना सुरक्षित है; ब्राउज़ करते ही यह फिर भर जाता है।"
+            "value" : "एल्बम कवर और लाइब्रेरी के पेज आपके डिवाइस पर रखे जाते हैं ताकि स्क्रीन तुरंत खुलें और आप ऑफ़लाइन भी ब्राउज़ कर सकें। इसे साफ़ करना सुरक्षित है; ब्राउज़ करते ही यह फिर भर जाता है।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sampul album dan halaman pustaka yang disimpan di ponsel Anda agar layar terbuka seketika dan Anda bisa menjelajah secara offline. Mengosongkannya aman; cache terisi lagi saat Anda menjelajah."
+            "value" : "Sampul album dan halaman pustaka yang disimpan di perangkat Anda agar layar terbuka seketika dan Anda bisa menjelajah secara offline. Mengosongkannya aman; cache terisi lagi saat Anda menjelajah."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le copertine degli album e le pagine della libreria conservate sul tuo telefono, così le schermate si aprono subito e puoi sfogliare offline. Svuotarla è sicuro; si riempie di nuovo mentre navighi."
+            "value" : "Le copertine degli album e le pagine della libreria conservate sul tuo dispositivo, così le schermate si aprono subito e puoi sfogliare offline. Svuotarla è sicuro; si riempie di nuovo mentre navighi."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "アルバムのカバーやライブラリのページをスマートフォンに保存しておくことで、画面がすぐに開き、オフラインでも閲覧できます。消去しても問題はなく、閲覧するにつれて再び蓄積されます。"
+            "value" : "アルバムのカバーやライブラリのページをデバイスに保存しておくことで、画面がすぐに開き、オフラインでも閲覧できます。消去しても問題はなく、閲覧するにつれて再び蓄積されます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "앨범 커버와 라이브러리 페이지를 휴대폰에 저장해 두어 화면이 즉시 열리고 오프라인에서도 둘러볼 수 있습니다. 지워도 안전하며, 둘러보는 동안 다시 채워집니다."
+            "value" : "앨범 커버와 라이브러리 페이지를 기기에 저장해 두어 화면이 즉시 열리고 오프라인에서도 둘러볼 수 있습니다. 지워도 안전하며, 둘러보는 동안 다시 채워집니다."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Albumcovers en bibliotheekpagina's die op je telefoon worden bewaard, zodat schermen direct openen en je ook offline kunt bladeren. Je kunt de cache veilig wissen; hij vult zich weer terwijl je bladert."
+            "value" : "Albumcovers en bibliotheekpagina's die op je apparaat worden bewaard, zodat schermen direct openen en je ook offline kunt bladeren. Je kunt de cache veilig wissen; hij vult zich weer terwijl je bladert."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Okładki albumów i strony biblioteki przechowywane na telefonie, dzięki czemu ekrany otwierają się natychmiast i możesz przeglądać bibliotekę offline. Wyczyszczenie jest bezpieczne, bo pamięć wypełnia się ponownie podczas przeglądania."
+            "value" : "Okładki albumów i strony biblioteki przechowywane na urządzeniu, dzięki czemu ekrany otwierają się natychmiast i możesz przeglądać bibliotekę offline. Wyczyszczenie jest bezpieczne, bo pamięć wypełnia się ponownie podczas przeglądania."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Capas de álbuns e páginas da biblioteca guardadas no seu celular para que as telas abram na hora e você possa navegar offline. Limpar é seguro; ele se enche de novo conforme você navega."
+            "value" : "Capas de álbuns e páginas da biblioteca guardadas no seu dispositivo para que as telas abram na hora e você possa navegar offline. Limpar é seguro; ele se enche de novo conforme você navega."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Capas de álbuns e páginas da biblioteca guardadas no seu telemóvel para que os ecrãs abram de imediato e possa navegar sem ligação. Limpá-la é seguro; volta a encher-se à medida que navega."
+            "value" : "Capas de álbuns e páginas da biblioteca guardadas no seu dispositivo para que os ecrãs abram de imediato e possa navegar sem ligação. Limpá-la é seguro; volta a encher-se à medida que navega."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Обложки альбомов и страницы библиотеки, которые хранятся на телефоне, чтобы экраны открывались мгновенно и можно было листать библиотеку офлайн. Очищать кэш безопасно: он снова заполнится, пока вы пользуетесь приложением."
+            "value" : "Обложки альбомов и страницы библиотеки, которые хранятся на устройстве, чтобы экраны открывались мгновенно и можно было листать библиотеку офлайн. Очищать кэш безопасно: он снова заполнится, пока вы пользуетесь приложением."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Albumomslag och biblioteksidor som sparas på din telefon så att skärmar öppnas direkt och du kan bläddra offline. Det är säkert att rensa den; den fylls på igen medan du bläddrar."
+            "value" : "Albumomslag och biblioteksidor som sparas på din enhet så att skärmar öppnas direkt och du kan bläddra offline. Det är säkert att rensa den; den fylls på igen medan du bläddrar."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ปกอัลบั้มและหน้าคลังที่เก็บไว้ในโทรศัพท์ เพื่อให้หน้าจอเปิดได้ทันทีและเรียกดูแบบออฟไลน์ได้ การล้างแคชปลอดภัย และแคชจะเต็มขึ้นอีกเมื่อคุณเรียกดู"
+            "value" : "ปกอัลบั้มและหน้าคลังที่เก็บไว้ในอุปกรณ์ เพื่อให้หน้าจอเปิดได้ทันทีและเรียกดูแบบออฟไลน์ได้ การล้างแคชปลอดภัย และแคชจะเต็มขึ้นอีกเมื่อคุณเรียกดู"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ekranların anında açılması ve çevrimdışıyken gezebilmen için telefonunda tutulan albüm kapakları ve kitaplık sayfaları. Temizlemek güvenlidir; gezindikçe yeniden dolar."
+            "value" : "Ekranların anında açılması ve çevrimdışıyken gezebilmen için cihazında tutulan albüm kapakları ve kitaplık sayfaları. Temizlemek güvenlidir; gezindikçe yeniden dolar."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Обкладинки альбомів і сторінки бібліотеки, що зберігаються на телефоні, щоб екрани відкривалися миттєво й можна було гортати бібліотеку офлайн. Очищати кеш безпечно: він знову заповниться, поки ви користуєтеся застосунком."
+            "value" : "Обкладинки альбомів і сторінки бібліотеки, що зберігаються на пристрої, щоб екрани відкривалися миттєво й можна було гортати бібліотеку офлайн. Очищати кеш безпечно: він знову заповниться, поки ви користуєтеся застосунком."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ảnh bìa album và các trang thư viện được lưu trên điện thoại để màn hình mở tức thì và bạn có thể duyệt khi ngoại tuyến. Xóa bộ nhớ đệm là an toàn; nó sẽ đầy lại khi bạn duyệt."
+            "value" : "Ảnh bìa album và các trang thư viện được lưu trên thiết bị để màn hình mở tức thì và bạn có thể duyệt khi ngoại tuyến. Xóa bộ nhớ đệm là an toàn; nó sẽ đầy lại khi bạn duyệt."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "专辑封面和媒体库页面会保存在你的手机上，让界面瞬间打开，也能离线浏览。清除缓存是安全的，随着你的浏览它会重新积累。"
+            "value" : "专辑封面和媒体库页面会保存在你的设备上，让界面瞬间打开，也能离线浏览。清除缓存是安全的，随着你的浏览它会重新积累。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保存在手機上的專輯封面和媒體庫頁面，讓畫面能立即開啟，離線時也能瀏覽。清除快取很安全，隨著你瀏覽，它會再次累積。"
+            "value" : "保存在裝置上的專輯封面和媒體庫頁面，讓畫面能立即開啟，離線時也能瀏覽。清除快取很安全，隨著你瀏覽，它會再次累積。"
           }
         }
       }
@@ -16685,6 +16685,144 @@
         }
       }
     },
+    "Play or pause" : {
+      "comment" : "iPad hardware keyboard: name of the space bar shortcut in the shortcuts list (hold ⌘); plays or pauses the current song",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تشغيل أو إيقاف مؤقت"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiedergabe oder Pause"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play or pause"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproducir o pausar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lire ou mettre en pause"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "चलाएँ या रोकें"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Putar atau jeda"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riproduci o metti in pausa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再生または一時停止"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "재생 또는 일시정지"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afspelen of pauzeren"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odtwórz lub wstrzymaj"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproduzir ou pausar"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproduzir ou pausar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Воспроизвести или пауза"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spela upp eller pausa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เล่นหรือหยุดชั่วคราว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oynat veya duraklat"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відтворити або пауза"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phát hoặc tạm dừng"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "播放或暂停"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "播放或暫停"
+          }
+        }
+      }
+    },
     "Playback" : {
       "comment" : "Settings group header (shown in capitals)",
       "extractionState" : "manual",
@@ -25379,56 +25517,56 @@
         }
       }
     },
-    "The server didn't send audio this phone can play." : {
+    "The server didn't send audio this device can play." : {
       "comment" : "Player error when a streamed song failed even after asking the server to convert it to MP3",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لم يرسل الخادم صوتًا يمكن لهذا الهاتف تشغيله."
+            "value" : "لم يرسل الخادم صوتًا يمكن لهذا الجهاز تشغيله."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Server hat kein Audio gesendet, das dieses Telefon abspielen kann."
+            "value" : "Der Server hat kein Audio gesendet, das dieses Gerät abspielen kann."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The server didn't send audio this phone can play."
+            "value" : "The server didn't send audio this device can play."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El servidor no envió audio que este teléfono pueda reproducir."
+            "value" : "El servidor no envió audio que este dispositivo pueda reproducir."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le serveur n'a pas envoyé d'audio lisible par ce téléphone."
+            "value" : "Le serveur n'a pas envoyé d'audio lisible par cet appareil."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "सर्वर ने ऐसा ऑडियो नहीं भेजा जिसे यह फ़ोन चला सके।"
+            "value" : "सर्वर ने ऐसा ऑडियो नहीं भेजा जिसे यह डिवाइस चला सके।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Server tidak mengirim audio yang dapat diputar ponsel ini."
+            "value" : "Server tidak mengirim audio yang dapat diputar perangkat ini."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il server non ha inviato audio riproducibile da questo telefono."
+            "value" : "Il server non ha inviato audio riproducibile da questo dispositivo."
           }
         },
         "ja" : {
@@ -25440,79 +25578,79 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "서버가 이 휴대폰에서 재생할 수 있는 오디오를 보내지 않았습니다."
+            "value" : "서버가 이 기기에서 재생할 수 있는 오디오를 보내지 않았습니다."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De server stuurde geen audio die deze telefoon kan afspelen."
+            "value" : "De server stuurde geen audio die dit apparaat kan afspelen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Serwer nie wysłał dźwięku, który ten telefon może odtworzyć."
+            "value" : "Serwer nie wysłał dźwięku, który to urządzenie może odtworzyć."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O servidor não enviou um áudio que este telefone consiga tocar."
+            "value" : "O servidor não enviou um áudio que este dispositivo consiga tocar."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O servidor não enviou áudio que este telemóvel consiga reproduzir."
+            "value" : "O servidor não enviou áudio que este dispositivo consiga reproduzir."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сервер не прислал аудио, которое этот телефон может воспроизвести."
+            "value" : "Сервер не прислал аудио, которое это устройство может воспроизвести."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Servern skickade inget ljud som den här telefonen kan spela upp."
+            "value" : "Servern skickade inget ljud som den här enheten kan spela upp."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เซิร์ฟเวอร์ไม่ได้ส่งเสียงที่โทรศัพท์นี้เล่นได้"
+            "value" : "เซิร์ฟเวอร์ไม่ได้ส่งเสียงที่อุปกรณ์นี้เล่นได้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sunucu bu telefonun çalabileceği bir ses göndermedi."
+            "value" : "Sunucu bu cihazın çalabileceği bir ses göndermedi."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сервер не надіслав аудіо, яке цей телефон може відтворити."
+            "value" : "Сервер не надіслав аудіо, яке цей пристрій може відтворити."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Máy chủ không gửi âm thanh mà điện thoại này có thể phát."
+            "value" : "Máy chủ không gửi âm thanh mà thiết bị này có thể phát."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "服务器发送的音频无法在此手机上播放。"
+            "value" : "服务器发送的音频无法在此设备上播放。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "伺服器傳送的音訊無法在此手機上播放。"
+            "value" : "伺服器傳送的音訊無法在此裝置上播放。"
           }
         }
       }
@@ -28001,140 +28139,140 @@
         }
       }
     },
-    "Your downloads stay on this phone and come back when you sign in to the same account." : {
+    "Your downloads stay on this device and come back when you sign in to the same account." : {
       "comment" : "Sign-out confirmation dialog message",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تبقى تنزيلاتك على هذا الهاتف وتعود عند تسجيل الدخول إلى الحساب نفسه."
+            "value" : "تبقى تنزيلاتك على هذا الجهاز وتعود عند تسجيل الدخول إلى الحساب نفسه."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deine Downloads bleiben auf diesem Handy und sind wieder da, sobald du dich mit demselben Konto anmeldest."
+            "value" : "Deine Downloads bleiben auf diesem Gerät und sind wieder da, sobald du dich mit demselben Konto anmeldest."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your downloads stay on this phone and come back when you sign in to the same account."
+            "value" : "Your downloads stay on this device and come back when you sign in to the same account."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tus descargas se quedan en este teléfono y vuelven cuando inicies sesión con la misma cuenta."
+            "value" : "Tus descargas se quedan en este dispositivo y vuelven cuando inicies sesión con la misma cuenta."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vos téléchargements restent sur ce téléphone et reviennent quand vous vous reconnectez au même compte."
+            "value" : "Vos téléchargements restent sur cet appareil et reviennent quand vous vous reconnectez au même compte."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "आपके डाउनलोड इसी फ़ोन पर रहते हैं और उसी खाते में फिर साइन इन करने पर वापस मिल जाते हैं।"
+            "value" : "आपके डाउनलोड इसी डिवाइस पर रहते हैं और उसी खाते में फिर साइन इन करने पर वापस मिल जाते हैं।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Unduhan Anda tetap ada di ponsel ini dan akan muncul kembali saat Anda masuk ke akun yang sama."
+            "value" : "Unduhan Anda tetap ada di perangkat ini dan akan muncul kembali saat Anda masuk ke akun yang sama."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I tuoi download restano su questo telefono e tornano disponibili quando accedi di nuovo allo stesso account."
+            "value" : "I tuoi download restano su questo dispositivo e tornano disponibili quando accedi di nuovo allo stesso account."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ダウンロード済みの曲はこのスマートフォンに残り、同じアカウントでログインすると元に戻ります。"
+            "value" : "ダウンロード済みの曲はこのデバイスに残り、同じアカウントでログインすると元に戻ります。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "다운로드한 곡은 이 휴대폰에 그대로 남아 있으며, 같은 계정으로 다시 로그인하면 복원됩니다."
+            "value" : "다운로드한 곡은 이 기기에 그대로 남아 있으며, 같은 계정으로 다시 로그인하면 복원됩니다."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je downloads blijven op deze telefoon staan en zijn er weer als je inlogt met hetzelfde account."
+            "value" : "Je downloads blijven op dit apparaat staan en zijn er weer als je inlogt met hetzelfde account."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pobrane utwory zostają na tym telefonie i wrócą, gdy zalogujesz się na to samo konto."
+            "value" : "Pobrane utwory zostają na tym urządzeniu i wrócą, gdy zalogujesz się na to samo konto."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seus downloads ficam neste celular e voltam quando você entrar na mesma conta."
+            "value" : "Seus downloads ficam neste dispositivo e voltam quando você entrar na mesma conta."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "As suas transferências ficam neste telemóvel e voltam quando iniciar sessão na mesma conta."
+            "value" : "As suas transferências ficam neste dispositivo e voltam quando iniciar sessão na mesma conta."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скачанное останется на этом телефоне и вернётся, когда вы войдёте в тот же аккаунт."
+            "value" : "Скачанное останется на этом устройстве и вернётся, когда вы войдёте в тот же аккаунт."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dina nedladdningar ligger kvar på den här telefonen och är tillbaka när du loggar in på samma konto."
+            "value" : "Dina nedladdningar ligger kvar på den här enheten och är tillbaka när du loggar in på samma konto."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ไฟล์ที่ดาวน์โหลดจะยังอยู่ในโทรศัพท์เครื่องนี้ และจะกลับมาใช้ได้เมื่อคุณลงชื่อเข้าใช้บัญชีเดิม"
+            "value" : "ไฟล์ที่ดาวน์โหลดจะยังอยู่ในอุปกรณ์นี้ และจะกลับมาใช้ได้เมื่อคุณลงชื่อเข้าใช้บัญชีเดิม"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "İndirdiklerin bu telefonda kalır ve aynı hesapla tekrar giriş yaptığında geri gelir."
+            "value" : "İndirdiklerin bu cihazda kalır ve aynı hesapla tekrar giriş yaptığında geri gelir."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завантажене залишиться на цьому телефоні й повернеться, коли ви увійдете в той самий акаунт."
+            "value" : "Завантажене залишиться на цьому пристрої й повернеться, коли ви увійдете в той самий акаунт."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Các bản tải xuống vẫn nằm trên điện thoại này và sẽ trở lại khi bạn đăng nhập vào cùng tài khoản."
+            "value" : "Các bản tải xuống vẫn nằm trên thiết bị này và sẽ trở lại khi bạn đăng nhập vào cùng tài khoản."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的下载内容会保留在这部手机上，重新登录同一账号后即可恢复。"
+            "value" : "你的下载内容会保留在此设备上，重新登录同一账号后即可恢复。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的下載內容會保留在這支手機上，只要登入同一個帳號就會恢復。"
+            "value" : "你的下載內容會保留在這部裝置上，只要登入同一個帳號就會恢復。"
           }
         }
       }

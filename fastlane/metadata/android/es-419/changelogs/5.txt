@@ -1,0 +1,1 @@
+Spinwell ahora se siente como en casa en pantallas grandes. En iPad, tablets y plegables abiertos tienes una barra lateral o de navegación, y las páginas de álbumes y el reproductor completo aprovechan el ancho extra, con el reproductor en dos columnas en horizontal. En iPad, la barra espaciadora reproduce y pausa, y ⌘← y ⌘→ cambian de canción.

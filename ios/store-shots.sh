@@ -3,7 +3,8 @@
 # (https://demo.spinwell.app, reviewer / spinwell-review-2026), into $OUT/<language>/<n>-<name>.png. Uses the Debug app's
 # launch hooks (Hooks.swift), so no UI test is needed and nothing depends on translated labels.
 # scripts/shots/compose_ios.py then puts them under each locale's captions.
-#   DEVICE    simulator udid (default: the booted iPhone 18 Pro Max, for the 6.9" set)
+#   DEVICE    simulator udid (default: the booted iPhone 18 Pro Max, for the 6.9" set; an iPad Pro 13-inch in portrait for the
+#             13" iPad set, composed with IPAD=1)
 #   LANGS     languages to take, e.g. "de ar" (default: all 22)
 #   OUT       output folder (default ./store-shots)
 #   DOWNLOAD  1 = sign in fresh (reinstall) and download the seven albums the Downloads shot lists; takes ~10 minutes.

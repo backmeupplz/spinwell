@@ -148,7 +148,7 @@
 "label_original": "原始",
 "action_sign_out": "登出",
 "title_sign_out_confirm": "要登出嗎？",
-"msg_sign_out_confirm": "你的下載內容會保留在這支手機上，只要登入同一個帳號就會恢復。",
+"msg_sign_out_confirm": "你的下載內容會保留在這部裝置上，只要登入同一個帳號就會恢復。",
 "action_remove_all": "全部移除",
 "title_remove_all_downloads": "要移除所有下載內容嗎？",
 "msg_remove_all_downloads": "這會釋放 %s。你隨時都可以再次下載歌曲。",
@@ -174,7 +174,7 @@
 "info_resume": "如果關閉 App 時正在播放音樂，開啟 App 後會立刻接著播放。關閉此選項時，播放器會停在你上次離開的位置並保持暫停，點一下就能繼續。",
 "info_offline_mode": "只使用已下載的內容，完全不連線到伺服器。每當無法連線到你的伺服器時，App 也會自動切換成這個模式，例如 Tailscale 關閉的時候。",
 "info_scrobble": "讓你的伺服器知道你聽了什麼，這樣「最近播放」和「最常播放」才會準確，播放次數也會增加。離線時的播放紀錄會在你重新連線後送出。",
-"info_cache": "保存在手機上的專輯封面和媒體庫頁面，讓畫面能立即開啟，離線時也能瀏覽。清除快取很安全，隨著你瀏覽，它會再次累積。",
+"info_cache": "保存在裝置上的專輯封面和媒體庫頁面，讓畫面能立即開啟，離線時也能瀏覽。清除快取很安全，隨著你瀏覽，它會再次累積。",
 "info_downloads": "儲存供離線聆聽的歌曲。移除後會釋放空間，你隨時都可以再次下載。",
 "info_about": "Spinwell 是一款免費的開源播放器，適用於你自己的 Navidrome 或 OpenSubsonic 伺服器。沒有廣告，也沒有分析追蹤。",
 "action_repeat": "重複",
@@ -184,7 +184,7 @@
 "err_needs_https": "此伺服器需要安全連線。",
 "err_no_downloaded_next": "無法連線到伺服器，且接下來要播放的歌曲尚未下載。",
 "err_play_short": "無法播放這首歌",
-"err_play_stream": "伺服器傳送的音訊無法在此手機上播放。",
+"err_play_stream": "伺服器傳送的音訊無法在此裝置上播放。",
 "err_play_local": "無法開啟已下載的檔案。",
 "label_title": "標題",
 "label_duration": "時長",
@@ -193,5 +193,6 @@
 "title_remove_downloads_confirm": "移除下載內容？",
 "label_version": "版本",
 "label_source_code": "原始碼",
-"fmt_free_space": "這部 iPhone 上還有 %s 可用空間"
+"fmt_free_space": "這部裝置上還有 %s 可用空間",
+"a11y_play_pause": "播放或暫停"
 }
