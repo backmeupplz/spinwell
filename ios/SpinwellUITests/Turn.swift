@@ -18,6 +18,7 @@ final class Turn: XCTestCase {
         guard let s = env["SW_SERVER"], let u = env["SW_USER"], let p = env["SW_PASS"], let album = env["SW_ALBUM"] else { throw XCTSkip("no SW_SERVER/USER/PASS/ALBUM") }
         guard UIDevice.current.userInterfaceIdiom == .pad else { throw XCTSkip("a phone stays in portrait") }
         continueAfterFailure = false
+        skipAnimationIdleWait() // added first so it is restored last, after the orientation teardown (which also waits for idle)
         XCUIDevice.shared.orientation = .portrait
         addTeardownBlock { XCUIDevice.shared.orientation = .portrait } // a failure in landscape must not leave the next test sideways
         app.launchArguments = ["-server", s, "-user", u, "-pass", p, "-open", "album:\(album)", "-playalbum", album, "-startat", "1", "-player", "1"]
@@ -55,6 +56,7 @@ final class Turn: XCTestCase {
         guard let s = env["SW_SERVER"], let u = env["SW_USER"], let p = env["SW_PASS"], let album = env["SW_ALBUM"] else { throw XCTSkip("no SW_SERVER/USER/PASS/ALBUM") }
         guard UIDevice.current.userInterfaceIdiom == .pad else { throw XCTSkip("a hardware keyboard is an iPad thing") }
         continueAfterFailure = false
+        skipAnimationIdleWait()
         app.launchArguments = ["-server", s, "-user", u, "-pass", p, "-playalbum", album, "-startat", "1", "-player", "1"]
         app.launch()
         let close = app.buttons["player-close"], pause = app.buttons["player-play"]
@@ -74,6 +76,23 @@ final class Turn: XCTestCase {
         field.typeKey("a", modifierFlags: []); field.typeKey(" ", modifierFlags: []); field.typeKey("b", modifierFlags: [])
         // a key command that handled the space would have kept it from the field, so this also shows playback was left alone
         XCTAssertEqual((field.value as? String)?.lowercased(), "a b", "space in the search field did not type a space") // the field capitalizes
+    }
+}
+
+extension XCTestCase {
+    /// UIKit sometimes reports the start of one of its own animations and never the stop (iPadOS 27.2: a rotation animation
+    /// after a turn, and something while typing in the search field). XCTest counts UIView animation starts and stops to tell
+    /// when the app is idle, so it then sees the app as busy and waits 60 s before every action ("App animations complete
+    /// notification not received"), though nothing is animating (#1160).
+    /// This skips only that animation check, for the rest of the test and the teardown blocks added after this call; XCTest
+    /// still waits for the app's main run loop to go idle.
+    /// Uses a private XCUIAutomation method and does nothing if a later Xcode drops it.
+    func skipAnimationIdleWait() {
+        guard let c = NSClassFromString("XCUIApplicationProcess"),
+              let m = class_getInstanceMethod(c, NSSelectorFromString("_supportsAnimationsIdleNotifications")) else { return }
+        let no: @convention(block) (AnyObject) -> Bool = { _ in false }
+        let old = method_setImplementation(m, imp_implementationWithBlock(no))
+        addTeardownBlock { method_setImplementation(m, old) }
     }
 }
 
