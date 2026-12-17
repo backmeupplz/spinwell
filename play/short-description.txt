@@ -1,1 +1,1 @@
-A fast, beautiful music player for your own Navidrome or OpenSubsonic server.
+Free, ad-free Navidrome and OpenSubsonic music client with offline downloads.

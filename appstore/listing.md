@@ -10,7 +10,8 @@ Self-hosted music player
 A small, fast player for your own Navidrome or OpenSubsonic server. Browse your library, download music for offline listening and pick up right where you left off.
 
 ## Description (max 4000)
-Spinwell is a Navidrome player for iPhone: a small, fast, good-looking app with no ads that streams your own music collection from your server and downloads it for offline listening. It works with Navidrome and with any other server that speaks the OpenSubsonic or Subsonic API. Sign in with your server address, username and password, and your albums, artists and playlists are right there.
+Spinwell is a free, ad-free OpenSubsonic and Navidrome client for iPhone (3.6 MB on the App Store) that streams your own music collection and downloads albums or playlists for offline listening.
+Open source with no ads or analytics, it connects directly to any Navidrome, OpenSubsonic, or Subsonic server with original FLAC playback, synced lyrics, resumable downloads, and automatic offline mode.
 
 LISTEN
 • Stream songs in their original quality, FLAC included, or choose a lower quality for mobile data

@@ -9,7 +9,7 @@ are what they are) is in the private Prime Radiant repository, `projects/spinwel
 Spinwell for Navidrome
 
 ## Short description (max 80)
-A fast, beautiful music player for your own Navidrome or OpenSubsonic server.
+Free, ad-free Navidrome and OpenSubsonic music client with offline downloads.
 
 ## Full description (max 4000)
 See `full-description.txt` (the file the store upload reads, linked into `fastlane/metadata/android/en-US/`).
