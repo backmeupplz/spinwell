@@ -28,3 +28,29 @@ A Navidrome server, or any other server that speaks the Subsonic or OpenSubsonic
 - [Home page](https://spinwell.app/)
 - [Privacy policy](https://spinwell.app/privacy/)
 - [Source code](https://github.com/backmeupplz/spinwell)
+
+## Translations
+
+The site is also available in these languages, each page at its own address (the privacy policy stays in English):
+
+- [العربية](https://spinwell.app/ar/): Spinwell، مشغّل Navidrome لأجهزة Android وiPhone
+- [Deutsch](https://spinwell.app/de/): Spinwell · Navidrome-Player für Android und iPhone
+- [Español](https://spinwell.app/es/): Spinwell, reproductor de Navidrome para Android e iPhone
+- [Français](https://spinwell.app/fr/): Spinwell, lecteur Navidrome pour Android et iPhone
+- [हिन्दी](https://spinwell.app/hi/): Spinwell: Android और iPhone के लिए Navidrome प्लेयर
+- [Bahasa Indonesia](https://spinwell.app/id/): Spinwell, pemutar Navidrome untuk Android dan iPhone
+- [Italiano](https://spinwell.app/it/): Spinwell, lettore Navidrome per Android e iPhone
+- [日本語](https://spinwell.app/ja/): Spinwell · Android・iPhone用Navidrome音楽プレーヤー
+- [한국어](https://spinwell.app/ko/): Spinwell · Android·iPhone용 Navidrome 음악 플레이어
+- [Nederlands](https://spinwell.app/nl/): Spinwell, een Navidrome-speler voor Android en iPhone
+- [Polski](https://spinwell.app/pl/): Spinwell, odtwarzacz Navidrome na Androida i iPhone’a
+- [Português (Brasil)](https://spinwell.app/pt-br/): Spinwell, player de Navidrome para Android e iPhone
+- [Português (Portugal)](https://spinwell.app/pt-pt/): Spinwell, leitor Navidrome para Android e iPhone
+- [Русский](https://spinwell.app/ru/): Spinwell — плеер Navidrome для Android и iPhone
+- [Svenska](https://spinwell.app/sv/): Spinwell, en Navidrome-spelare för Android och iPhone
+- [ไทย](https://spinwell.app/th/): Spinwell เครื่องเล่น Navidrome สำหรับ Android และ iPhone
+- [Türkçe](https://spinwell.app/tr/): Spinwell · Android ve iPhone için Navidrome Müzik Çalar
+- [Українська](https://spinwell.app/uk/): Spinwell — плеєр Navidrome для Android і iPhone
+- [Tiếng Việt](https://spinwell.app/vi/): Spinwell, trình phát Navidrome cho Android và iPhone
+- [简体中文](https://spinwell.app/zh-hans/): Spinwell · Android 与 iPhone 上的 Navidrome 音乐播放器
+- [繁體中文](https://spinwell.app/zh-hant/): Spinwell · Android 與 iPhone 的 Navidrome 音樂播放器

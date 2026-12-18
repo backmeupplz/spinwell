@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spinwell, leitor Navidrome para Android e iPhone</title>
+<meta name="description" content="O Spinwell é um leitor pequeno, rápido e cuidado para o seu servidor Navidrome ou OpenSubsonic. Explore álbuns, transfira música sem ligação e retome logo.">
+<link rel="canonical" href="https://spinwell.app/pt-pt/">
+<link rel="alternate" hreflang="en" href="https://spinwell.app/">
+<link rel="alternate" hreflang="ar" href="https://spinwell.app/ar/">
+<link rel="alternate" hreflang="de" href="https://spinwell.app/de/">
+<link rel="alternate" hreflang="es" href="https://spinwell.app/es/">
+<link rel="alternate" hreflang="fr" href="https://spinwell.app/fr/">
+<link rel="alternate" hreflang="hi" href="https://spinwell.app/hi/">
+<link rel="alternate" hreflang="id" href="https://spinwell.app/id/">
+<link rel="alternate" hreflang="it" href="https://spinwell.app/it/">
+<link rel="alternate" hreflang="ja" href="https://spinwell.app/ja/">
+<link rel="alternate" hreflang="ko" href="https://spinwell.app/ko/">
+<link rel="alternate" hreflang="nl" href="https://spinwell.app/nl/">
+<link rel="alternate" hreflang="pl" href="https://spinwell.app/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://spinwell.app/pt-br/">
+<link rel="alternate" hreflang="pt-PT" href="https://spinwell.app/pt-pt/">
+<link rel="alternate" hreflang="ru" href="https://spinwell.app/ru/">
+<link rel="alternate" hreflang="sv" href="https://spinwell.app/sv/">
+<link rel="alternate" hreflang="th" href="https://spinwell.app/th/">
+<link rel="alternate" hreflang="tr" href="https://spinwell.app/tr/">
+<link rel="alternate" hreflang="uk" href="https://spinwell.app/uk/">
+<link rel="alternate" hreflang="vi" href="https://spinwell.app/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://spinwell.app/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://spinwell.app/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://spinwell.app/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="theme-color" content="#0d0b14">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="sv_SE">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:site_name" content="Spinwell">
+<meta property="og:url" content="https://spinwell.app/pt-pt/">
+<meta property="og:title" content="Spinwell, leitor Navidrome para Android e iPhone">
+<meta property="og:description" content="O seu próprio servidor de música, reproduzido com esmero: explore a biblioteca, transfira para ouvir sem ligação e retome onde ficou.">
+<meta property="og:image" content="https://spinwell.app/og/pt-pt/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logótipo do Spinwell, um disco brilhante com a linha: A sua biblioteca Navidrome, reproduzida com elegância">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spinwell, leitor Navidrome para Android e iPhone">
+<meta name="twitter:description" content="O seu próprio servidor de música, reproduzido com esmero: explore a biblioteca, transfira para ouvir sem ligação e retome onde ficou.">
+<meta name="twitter:image" content="https://spinwell.app/og/pt-pt/home.jpg">
+<meta name="twitter:image:alt" content="Logótipo do Spinwell, um disco brilhante com a linha: A sua biblioteca Navidrome, reproduzida com elegância">
+<style>
+:root{--bg:#0d0b14;--card:#17131f;--line:#2a2335;--text:#f4f0fa;--dim:#a99fb8;--a1:#ff7a45;--a2:#ff3d81;--a3:#8b5cf6}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;-webkit-font-smoothing:antialiased}
+body{background:radial-gradient(1200px 700px at 70% -10%,rgba(255,61,129,.18),transparent 60%),radial-gradient(900px 600px at 0% 10%,rgba(139,92,246,.16),transparent 60%),var(--bg);min-height:100vh}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:-.01em;text-decoration:none}
+.brand svg{width:34px;height:34px}
+nav .links a{color:var(--dim);text-decoration:none;margin-left:22px;font-size:15px}
+nav .links a:hover{color:var(--text)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:56px 0 80px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-.035em;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--a1),var(--a2) 55%,var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--dim);font-size:19px;margin:22px 0 32px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:#4a3d5c}
+.btn.primary{background:linear-gradient(90deg,var(--a1),var(--a2));border:0;color:#fff}
+.note{color:var(--dim);font-size:14px;margin-top:16px}
+.disc{position:relative;aspect-ratio:1;max-width:420px;width:100%;justify-self:center}
+.disc svg{width:100%;height:100%;animation:spin 18s linear infinite;filter:drop-shadow(0 30px 80px rgba(255,61,129,.35))}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.disc svg{animation:none}}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.025em;line-height:1.1;margin-bottom:14px}
+.sub{color:var(--dim);max-width:40em;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.card h3{font-size:18px;margin:14px 0 8px;letter-spacing:-.01em}
+.card p{color:var(--dim);font-size:15.5px}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(255,122,69,.18),rgba(139,92,246,.18));border:1px solid var(--line)}
+.ico svg{width:22px;height:22px;stroke:#ffb199;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:600;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--dim)}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--dim);margin-top:10px}
+footer{padding:40px 0 56px;color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:var(--dim)}
+@media (max-width:820px){.hero{grid-template-columns:1fr;padding-top:24px}.disc{max-width:300px;order:-1}.grid{grid-template-columns:1fr}nav .links a:not(:last-child){display:none}}
+[dir="rtl"] .faq summary::after{float:left}
+[dir="rtl"] nav .links a{margin-left:0;margin-right:22px}
+nav.langs{display:flex;flex-wrap:wrap;gap:4px 8px;margin:20px 0 0;padding:0}nav.langs a{display:inline-block;padding:4px 8px;min-height:32px;border-radius:6px}nav.langs a[aria-current]{font-weight:700;text-decoration:none;color:inherit}h1,h2,p,li{overflow-wrap:break-word;hyphens:auto}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "MobileApplication",
+   "name": "Spinwell",
+   "url": "https://spinwell.app/pt-pt/",
+   "inLanguage": "pt-PT",
+   "description": "O Spinwell é um leitor pequeno, rápido e cuidado para o seu servidor Navidrome ou OpenSubsonic. Explore álbuns, transfira música sem ligação e retome logo.",
+   "applicationCategory": "MusicApplication",
+   "operatingSystem": "Android, iOS",
+   "image": "https://spinwell.app/og/pt-pt/home.jpg",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "installUrl": [
+    "https://apps.apple.com/app/spinwell-for-navidrome/id6835678238",
+    "https://play.google.com/store/apps/details?id=com.borodutch.spinwell"
+   ],
+   "sameAs": [
+    "https://github.com/backmeupplz/spinwell",
+    "https://apps.apple.com/app/spinwell-for-navidrome/id6835678238",
+    "https://play.google.com/store/apps/details?id=com.borodutch.spinwell"
+   ],
+   "author": {
+    "@type": "Person",
+    "name": "Nikita Kolmogorov",
+    "url": "https://borodutch.com"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "pt-PT",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "De que preciso para usar o Spinwell?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Precisa de um servidor Navidrome, ou de outro servidor compatível com a API Subsonic ou OpenSubsonic, além do endereço, nome de utilizador e palavra-passe. O Spinwell liga-se apenas a esse servidor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Funciona com o meu servidor no Tailscale?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Introduza o endereço tailnet do servidor e o Spinwell reproduz a partir dele sempre que o telemóvel estiver ligado à tailnet, recorrendo às transferências quando não estiver."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Reproduz ficheiros sem perdas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Os ficheiros FLAC são reproduzidos tal como estão no servidor por predefinição, e pode escolher uma qualidade inferior em dados móveis para o servidor converter as músicas em ficheiros mais pequenos na hora."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O Spinwell é uma aplicação oficial do Navidrome?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. O Spinwell é uma aplicação independente de código aberto criada por Nikita Kolmogorov, sem afiliação nem aprovação do projeto Navidrome."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+<nav aria-label="Primary">
+  <a class="brand" href="/pt-pt/" aria-label="Início do Spinwell"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a45"/><stop offset=".55" stop-color="#ff3d81"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="url(#g)"/><circle cx="32" cy="32" r="21" fill="none" stroke="#0d0b14" stroke-opacity=".35" stroke-width="2"/><circle cx="32" cy="32" r="14" fill="none" stroke="#0d0b14" stroke-opacity=".35" stroke-width="2"/><circle cx="32" cy="32" r="6" fill="#0d0b14"/></svg>Spinwell</a>
+  <div class="links"><a href="#features">Funcionalidades</a><a href="#faq">Perguntas frequentes</a><a href="https://github.com/backmeupplz/spinwell">Código</a></div>
+</nav>
+</div></header>
+
+<main>
+<div class="wrap">
+<div class="hero">
+  <div>
+    <h1>A sua biblioteca Navidrome, <em>reproduzida com elegância</em>.</h1>
+    <p class="lead">O Spinwell é um leitor pequeno e rápido para Android e iPhone que se liga ao seu próprio servidor Navidrome ou OpenSubsonic, para que a música que reuniu soe e se apresente como merece, em casa ou sem rede alguma.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://apps.apple.com/app/spinwell-for-navidrome/id6835678238">Descarregar na App Store</a>
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.borodutch.spinwell">Obter no Google Play</a>
+      <a class="btn" href="https://github.com/backmeupplz/spinwell/releases/latest/download/spinwell.apk">APK para Android</a>
+      <a class="btn" href="https://github.com/backmeupplz/spinwell">Código no GitHub</a>
+    </div>
+    <p class="note">O Spinwell está na App Store e no Google Play. É gratuito e de código aberto, sem anúncios nem analítica.</p>
+  </div>
+  <div class="disc" aria-hidden="true">
+    <svg viewBox="0 0 400 400"><defs><radialGradient id="v" cx=".5" cy=".5" r=".5"><stop offset=".2" stop-color="#1b1624"/><stop offset="1" stop-color="#0f0c16"/></radialGradient><linearGradient id="l" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a45"/><stop offset=".55" stop-color="#ff3d81"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><circle cx="200" cy="200" r="196" fill="url(#v)"/><g fill="none" stroke="#2c2438" stroke-width="1.2"><circle cx="200" cy="200" r="180"/><circle cx="200" cy="200" r="166"/><circle cx="200" cy="200" r="152"/><circle cx="200" cy="200" r="138"/><circle cx="200" cy="200" r="124"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="96"/></g><path d="M200 4a196 196 0 0 1 150 70L200 200Z" fill="url(#s)"/><circle cx="200" cy="200" r="72" fill="url(#l)"/><circle cx="200" cy="200" r="50" fill="none" stroke="#0d0b14" stroke-opacity=".3" stroke-width="3"/><circle cx="200" cy="200" r="9" fill="#0d0b14"/></svg>
+  </div>
+</div>
+</div>
+
+<section id="features"><div class="wrap">
+  <h2>Tudo o que quer numa aplicação de música, e nada do que não precisa.</h2>
+  <p class="sub">O Spinwell faz poucas coisas e fá-las com cuidado, com transições fluidas, capas grandes e nítidas e um leitor que abre de imediato.</p>
+  <div class="grid">
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3>Toda a biblioteca à mão</h3><p>Explore artistas, álbuns, playlists, músicas e favoritos, com Reproduzidas recentemente, Adicionados recentemente e Mais reproduzidos à espera no ecrã Início.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></div><h3>Transferências que resistem a falhas</h3><p>Guarde um álbum, uma playlist ou uma única música para ouvir sem ligação; uma transferência interrompida retoma onde parou em vez de recomeçar do início.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5 12.6a10 10 0 0 1 14 0"/><path d="m3 3 18 18"/></svg></div><h3>Sem ligação e sem pensar nisso</h3><p>Quando o servidor está inacessível, por exemplo com o Tailscale desligado, o Spinwell muda discretamente para as suas transferências e atualiza assim que regressa.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg></div><h3>Uma lista A seguir que molda ao seu gosto</h3><p>Veja o que vem a seguir, arraste músicas para a ordem pretendida e adicione qualquer faixa a Reproduzir a seguir sem perder o álbum que está a ouvir.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="M4 4l5 5"/></svg></div><h3>Modo aleatório equilibrado</h3><p>O modo Aleatório afasta artistas e álbuns para não ouvir a mesma banda duas vezes seguidas, e desativá-lo devolve a ordem original.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Exatamente onde ficou</h3><p>Abra a aplicação e a sua música, a fila e o instante exato da faixa já lá estão, prontos para continuar com um só toque.</p></div>
+  </div>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap">
+  <h2>Perguntas frequentes</h2>
+  <details><summary>De que preciso para usar o Spinwell?</summary><p>Precisa de um servidor Navidrome, ou de outro servidor compatível com a API Subsonic ou OpenSubsonic, além do endereço, nome de utilizador e palavra-passe. O Spinwell liga-se apenas a esse servidor.</p></details>
+  <details><summary>Funciona com o meu servidor no Tailscale?</summary><p>Sim. Introduza o endereço tailnet do servidor e o Spinwell reproduz a partir dele sempre que o telemóvel estiver ligado à tailnet, recorrendo às transferências quando não estiver.</p></details>
+  <details><summary>Reproduz ficheiros sem perdas?</summary><p>Os ficheiros FLAC são reproduzidos tal como estão no servidor por predefinição, e pode escolher uma qualidade inferior em dados móveis para o servidor converter as músicas em ficheiros mais pequenos na hora.</p></details>
+  <details><summary>O Spinwell é uma aplicação oficial do Navidrome?</summary><p>Não. O Spinwell é uma aplicação independente de código aberto criada por Nikita Kolmogorov, sem afiliação nem aprovação do projeto Navidrome.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">O Spinwell é gratuito e de código aberto sob licença MIT. <a href="/privacy/">Privacidade</a> · <a href="https://github.com/backmeupplz/spinwell">Código-fonte</a><nav class="langs" aria-label="Idioma"><a href="/" hreflang="en" lang="en">English</a> <a href="/ar/" hreflang="ar" lang="ar">العربية</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a> <a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/it/" hreflang="it" lang="it">Italiano</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> <a href="/pt-pt/" hreflang="pt-PT" lang="pt-PT" aria-current="page">Português (Portugal)</a> <a href="/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/sv/" hreflang="sv" lang="sv">Svenska</a> <a href="/th/" hreflang="th" lang="th">ไทย</a> <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/uk/" hreflang="uk" lang="uk">Українська</a> <a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a> <a href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav></div></footer>
+</body>
+</html>
