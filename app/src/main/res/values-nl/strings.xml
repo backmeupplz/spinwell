@@ -198,4 +198,9 @@
     <string name="err_play_short">Kan dit nummer niet afspelen</string>
     <string name="err_play_stream">De server stuurde geen audio die dit apparaat kan afspelen.</string>
     <string name="err_play_local">Het gedownloade bestand kan niet worden geopend.</string>
+    <string name="action_feedback">Feedback</string>
+    <string name="action_send_feedback">Feedback sturen</string>
+    <string name="action_send_feedback_ellipsis">Feedback sturen…</string>
+    <string name="info_feedback">Opent een e-mail aan ons met de appversie, je systeem en je apparaatmodel al ingevuld, zodat je alleen schrijft wat er gebeurde. Er gaat niets over je server, account of muziek in.</string>
+    <string name="feedback_copied">Geen mail-app: adres en details gekopieerd</string>
 </resources>

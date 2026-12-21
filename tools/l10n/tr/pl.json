@@ -219,5 +219,10 @@
   "label_version": "Wersja",
   "label_source_code": "Kod źródłowy",
   "fmt_free_space": "Wolne miejsce na tym urządzeniu: %s",
-"a11y_play_pause": "Odtwórz lub wstrzymaj"
+"a11y_play_pause": "Odtwórz lub wstrzymaj",
+  "action_feedback": "Opinia",
+  "action_send_feedback": "Wyślij opinię",
+  "action_send_feedback_ellipsis": "Wyślij opinię…",
+  "info_feedback": "Otwiera e-mail do nas z wpisaną już wersją aplikacji, systemem i modelem urządzenia, więc piszesz tylko, co się stało. Nie trafia tam nic o Twoim serwerze, koncie ani muzyce.",
+  "feedback_copied": "Brak aplikacji pocztowej: adres i szczegóły skopiowane"
 }

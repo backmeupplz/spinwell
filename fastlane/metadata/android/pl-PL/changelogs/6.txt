@@ -1,0 +1,1 @@
+Teraz jednym dotknięciem powiesz nam, co poszło nie tak albo czego brakuje: nowy przycisk Opinia na ekranie głównym, link Wyślij opinię na ekranie logowania i wiersz w Ustawieniach otwierają e-mail do nas z wpisaną wersją aplikacji i systemem. Nie trafia tam nic o Twoim serwerze, koncie ani muzyce.

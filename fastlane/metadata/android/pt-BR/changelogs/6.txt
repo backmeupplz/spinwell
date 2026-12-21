@@ -1,0 +1,1 @@
+Agora você pode nos contar o que deu errado ou o que gostaria com um toque: o novo botão Feedback no Início, o link Enviar feedback na tela de login e a linha em Ajustes abrem um e-mail para nós com a versão do app e seu sistema já preenchidos. Nada sobre seu servidor, sua conta ou suas músicas é incluído.

@@ -15,8 +15,8 @@ android {
         applicationId = "com.borodutch.spinwell"
         minSdk = 29
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.0.3"
+        versionCode = 6
+        versionName = "1.0.4"
     }
     signingConfigs {
         if (keys.isNotEmpty()) create("upload") {

@@ -198,4 +198,9 @@
     <string name="err_play_short">Song konnte nicht abgespielt werden</string>
     <string name="err_play_stream">Der Server hat kein Audio gesendet, das dieses Gerät abspielen kann.</string>
     <string name="err_play_local">Die heruntergeladene Datei lässt sich nicht öffnen.</string>
+    <string name="action_feedback">Feedback</string>
+    <string name="action_send_feedback">Feedback senden</string>
+    <string name="action_send_feedback_ellipsis">Feedback senden…</string>
+    <string name="info_feedback">Öffnet eine E-Mail an uns, in der App-Version, System und Gerätemodell schon stehen, sodass du nur noch schreibst, was passiert ist. Nichts über deinen Server, dein Konto oder deine Musik kommt hinein.</string>
+    <string name="feedback_copied">Keine Mail-App: Adresse und Details kopiert</string>
 </resources>

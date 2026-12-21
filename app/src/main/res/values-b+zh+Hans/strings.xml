@@ -193,4 +193,9 @@
     <string name="err_play_short">无法播放这首歌</string>
     <string name="err_play_stream">服务器发送的音频无法在此设备上播放。</string>
     <string name="err_play_local">无法打开已下载的文件。</string>
+    <string name="action_feedback">反馈</string>
+    <string name="action_send_feedback">发送反馈</string>
+    <string name="action_send_feedback_ellipsis">发送反馈…</string>
+    <string name="info_feedback">打开一封发给我们的邮件，已填好应用版本、你的系统和设备型号，你只需写下发生了什么。不会包含你的服务器、账户或音乐的任何信息。</string>
+    <string name="feedback_copied">没有邮件应用：已复制地址和详细信息</string>
 </resources>

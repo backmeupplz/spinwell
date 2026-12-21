@@ -54,6 +54,7 @@ struct HomeView: View {
         }
         .navigationTitle("Home").navigationBarTitleDisplayMode(.inline)
         .toolbar {
+            ToolbarItem(placement: .topBarLeading) { FeedbackButton() }
             ToolbarItem(placement: .topBarTrailing) {
                 Button { nav.open(.settings) } label: { Image(systemName: "gearshape") }.accessibilityLabel("Settings").accessibilityIdentifier("settings")
             }

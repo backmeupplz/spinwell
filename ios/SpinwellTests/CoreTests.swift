@@ -5,6 +5,18 @@ private func song(_ id: String, artist: String, album: String = "A", suffix: Str
     Song(id: id, title: id, album: album, albumId: album, artist: artist, artistId: artist, suffix: suffix)
 }
 
+final class FeedbackTests: XCTestCase {
+    func testMail() {
+        let m = Feedback.mail(platform: "iPhone", version: "1.0.4", build: "6", os: "iOS 26.1", device: "iPhone17,1", language: "de-DE")
+        XCTAssertEqual(m.subject, "Spinwell feedback (iPhone 1.0.4)")
+        XCTAssertEqual(m.body, "\n\n--\nApp: Spinwell iPhone 1.0.4 (6)\nSystem: iOS 26.1\nDevice: iPhone17,1\nLanguage: de-DE\n")
+        XCTAssertEqual(m.url, "mailto:support@borodutch.com?subject=Spinwell%20feedback%20%28iPhone%201.0.4%29&body=%0D%0A%0D%0A--%0D%0AApp%3A%20Spinwell%20iPhone%201.0.4%20%286%29"
+            + "%0D%0ASystem%3A%20iOS%2026.1%0D%0ADevice%3A%20iPhone17%2C1%0D%0ALanguage%3A%20de-DE%0D%0A")
+        XCTAssertEqual(m.text, "To: support@borodutch.com\nSubject: Spinwell feedback (iPhone 1.0.4)\n\nApp: Spinwell iPhone 1.0.4 (6)\nSystem: iOS 26.1\nDevice: iPhone17,1\nLanguage: de-DE\n")
+        XCTAssertTrue(Feedback.mail(platform: "iPad", version: "1", build: "1", os: "", device: "Ünï & co", language: "").url.hasSuffix("Device%3A%20%C3%9Cn%C3%AF%20%26%20co%0D%0A"))
+    }
+}
+
 final class AuthTests: XCTestCase {
     func testToken() {
         // md5("sesame" + "c19b2d") from the Subsonic API docs

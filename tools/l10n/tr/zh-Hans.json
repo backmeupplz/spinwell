@@ -194,5 +194,10 @@
 "label_version": "版本",
 "label_source_code": "源代码",
 "fmt_free_space": "此设备上还有 %s 可用空间",
-"a11y_play_pause": "播放或暂停"
+"a11y_play_pause": "播放或暂停",
+ "action_feedback": "反馈",
+ "action_send_feedback": "发送反馈",
+ "action_send_feedback_ellipsis": "发送反馈…",
+ "info_feedback": "打开一封发给我们的邮件，已填好应用版本、你的系统和设备型号，你只需写下发生了什么。不会包含你的服务器、账户或音乐的任何信息。",
+ "feedback_copied": "没有邮件应用：已复制地址和详细信息"
 }

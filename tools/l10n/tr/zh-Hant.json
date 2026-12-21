@@ -194,5 +194,10 @@
 "label_version": "版本",
 "label_source_code": "原始碼",
 "fmt_free_space": "這部裝置上還有 %s 可用空間",
-"a11y_play_pause": "播放或暫停"
+"a11y_play_pause": "播放或暫停",
+"action_feedback": "意見回饋",
+"action_send_feedback": "傳送意見回饋",
+"action_send_feedback_ellipsis": "傳送意見回饋…",
+"info_feedback": "開啟一封寄給我們的郵件，已填好 App 版本、你的系統和裝置型號，你只要寫下發生了什麼。不會包含你的伺服器、帳號或音樂的任何資訊。",
+"feedback_copied": "沒有郵件 App：已拷貝地址和詳細資訊"
 }

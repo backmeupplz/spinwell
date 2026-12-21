@@ -193,4 +193,9 @@
     <string name="err_play_short">Lagu ini tidak dapat diputar</string>
     <string name="err_play_stream">Server tidak mengirim audio yang dapat diputar perangkat ini.</string>
     <string name="err_play_local">File yang diunduh tidak dapat dibuka.</string>
+    <string name="action_feedback">Masukan</string>
+    <string name="action_send_feedback">Kirim masukan</string>
+    <string name="action_send_feedback_ellipsis">Kirim masukan…</string>
+    <string name="info_feedback">Membuka email untuk kami yang sudah berisi versi aplikasi, sistem, dan model perangkatmu, jadi kamu tinggal menulis apa yang terjadi. Tidak ada apa pun tentang server, akun, atau musikmu yang disertakan.</string>
+    <string name="feedback_copied">Tidak ada aplikasi email: alamat dan detail disalin</string>
 </resources>

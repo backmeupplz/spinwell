@@ -1,0 +1,1 @@
+Ora puoi dirci cosa non va o cosa ti piacerebbe con un tocco: il nuovo pulsante Feedback nella Home, il link Invia feedback nella schermata di accesso e la riga nelle Impostazioni aprono un’email per noi con la versione dell’app e il tuo sistema già compilati. Non include nulla del tuo server, del tuo account o della tua musica.

@@ -208,4 +208,9 @@
     <string name="err_play_short">Nie udało się odtworzyć utworu</string>
     <string name="err_play_stream">Serwer nie wysłał dźwięku, który to urządzenie może odtworzyć.</string>
     <string name="err_play_local">Nie można otworzyć pobranego pliku.</string>
+    <string name="action_feedback">Opinia</string>
+    <string name="action_send_feedback">Wyślij opinię</string>
+    <string name="action_send_feedback_ellipsis">Wyślij opinię…</string>
+    <string name="info_feedback">Otwiera e-mail do nas z wpisaną już wersją aplikacji, systemem i modelem urządzenia, więc piszesz tylko, co się stało. Nie trafia tam nic o Twoim serwerze, koncie ani muzyce.</string>
+    <string name="feedback_copied">Brak aplikacji pocztowej: adres i szczegóły skopiowane</string>
 </resources>

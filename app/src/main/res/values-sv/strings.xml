@@ -198,4 +198,9 @@
     <string name="err_play_short">Kunde inte spela låten</string>
     <string name="err_play_stream">Servern skickade inget ljud som den här enheten kan spela upp.</string>
     <string name="err_play_local">Den nedladdade filen kan inte öppnas.</string>
+    <string name="action_feedback">Feedback</string>
+    <string name="action_send_feedback">Skicka feedback</string>
+    <string name="action_send_feedback_ellipsis">Skicka feedback…</string>
+    <string name="info_feedback">Öppnar ett mejl till oss med appversion, system och enhetsmodell redan ifyllda, så du skriver bara vad som hände. Inget om din server, ditt konto eller din musik följer med.</string>
+    <string name="feedback_copied">Ingen e-postapp: adress och uppgifter kopierade</string>
 </resources>

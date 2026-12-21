@@ -208,4 +208,9 @@
     <string name="err_play_short">Не удалось воспроизвести песню</string>
     <string name="err_play_stream">Сервер не прислал аудио, которое это устройство может воспроизвести.</string>
     <string name="err_play_local">Не удаётся открыть скачанный файл.</string>
+    <string name="action_feedback">Отзыв</string>
+    <string name="action_send_feedback">Написать нам</string>
+    <string name="action_send_feedback_ellipsis">Написать нам…</string>
+    <string name="info_feedback">Открывает письмо нам, где уже указаны версия приложения, ваша система и модель устройства, так что остаётся написать, что случилось. Ничего о вашем сервере, аккаунте или музыке туда не попадает.</string>
+    <string name="feedback_copied">Нет почтового приложения: адрес и подробности скопированы</string>
 </resources>

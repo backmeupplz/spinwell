@@ -1,0 +1,1 @@
+Ahora puedes contarnos qué falló o qué te gustaría con un toque: el nuevo botón Comentarios en Inicio, el enlace Enviar comentarios en la pantalla de inicio de sesión y la fila en Ajustes abren un correo para nosotros con la versión de la app y tu sistema ya escritos. No incluye nada de tu servidor, tu cuenta ni tu música.

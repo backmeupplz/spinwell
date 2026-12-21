@@ -194,5 +194,10 @@
  "label_version": "버전",
  "label_source_code": "소스 코드",
  "fmt_free_space": "이 기기의 여유 공간 %s",
-"a11y_play_pause": "재생 또는 일시정지"
+"a11y_play_pause": "재생 또는 일시정지",
+ "action_feedback": "피드백",
+ "action_send_feedback": "피드백 보내기",
+ "action_send_feedback_ellipsis": "피드백 보내기…",
+ "info_feedback": "앱 버전, 시스템, 기기 모델이 미리 채워진 이메일을 열어 주므로 무슨 일이 있었는지만 쓰면 됩니다. 서버, 계정, 음악에 관한 정보는 포함되지 않습니다.",
+ "feedback_copied": "메일 앱 없음: 주소와 세부 정보를 복사했습니다"
 }

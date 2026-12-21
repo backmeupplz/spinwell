@@ -103,6 +103,9 @@ fun SignIn() {
         Button(::go, Modifier.fillMaxWidth().height(52.dp), enabled = !busy, colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Color(0xFF16112E))) {
             if (busy) CircularProgressIndicator(Modifier.size(22.dp), Color(0xFF16112E), strokeWidth = 2.5.dp) else Text(stringResource(R.string.action_sign_in), fontWeight = FontWeight700)
         }
+        // people get stuck here: one tap to write to us (SPEC "Feedback")
+        val ctx = LocalContext.current
+        TextButton({ sendFeedback(ctx) }, Modifier.padding(top = 12.dp)) { Text(stringResource(R.string.action_send_feedback), color = Muted, style = MaterialTheme.typography.bodySmall) }
     }
 }
 
@@ -208,7 +211,12 @@ fun Shell() {
             if (rail) Column(
                 Modifier.align(Alignment.CenterStart).fillMaxHeight().width(railW).background(Bg).padding(top = statusTop + 24.dp, bottom = navBottom),
                 horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp),
-            ) { tabs.forEach { (route, label, icon) -> TabItem(route, label, icon, Modifier.fillMaxWidth().height(64.dp)) } }
+            ) {
+                tabs.forEach { (route, label, icon) -> TabItem(route, label, icon, Modifier.fillMaxWidth().height(64.dp)) }
+                Spacer(Modifier.weight(1f))
+                // Feedback at the rail's foot (SPEC "Feedback"), clear of the mini player beside it
+                RailItem(stringResource(R.string.action_feedback), Ic.Feedback, Muted, Modifier.fillMaxWidth().height(64.dp).padding(bottom = 8.dp)) { sendFeedback(ctx) }
+            }
             // tab bar slides away as the full player opens
             else Row(
                 Modifier.align(Alignment.BottomCenter).fillMaxWidth().graphicsLayer { translationY = exp.value * size.height * 1.2f }
@@ -222,12 +230,16 @@ fun Shell() {
 
 @Composable
 private fun TabItem(route: Route, label: Int, icon: androidx.compose.ui.graphics.vector.ImageVector, modifier: Modifier) {
-    val sel = Nav.tab == route
-    val tint by animateColorAsStateCompat(if (sel) Accent else Muted)
-    Column(modifier.clickable(indication = null, interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }) { Nav.go(route) },
+    val tint by animateColorAsStateCompat(if (Nav.tab == route) Accent else Muted)
+    RailItem(stringResource(label), icon, tint, modifier) { Nav.go(route) }
+}
+
+@Composable
+private fun RailItem(label: String, icon: androidx.compose.ui.graphics.vector.ImageVector, tint: Color, modifier: Modifier, onClick: () -> Unit) {
+    Column(modifier.clickable(indication = null, interactionSource = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }, onClick = onClick),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
         Glyph(icon, tint, 24.dp)
-        Text(stringResource(label), fontSize = 11.sp, color = tint, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 2.dp))
+        Text(label, fontSize = 11.sp, color = tint, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 2.dp))
     }
 }
 

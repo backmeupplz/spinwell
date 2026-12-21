@@ -218,4 +218,9 @@
     <string name="err_play_short">تعذّر تشغيل هذه الأغنية</string>
     <string name="err_play_stream">لم يرسل الخادم صوتًا يمكن لهذا الجهاز تشغيله.</string>
     <string name="err_play_local">لا يمكن فتح الملف الذي تم تنزيله.</string>
+    <string name="action_feedback">ملاحظات</string>
+    <string name="action_send_feedback">أرسل ملاحظاتك</string>
+    <string name="action_send_feedback_ellipsis">أرسل ملاحظاتك…</string>
+    <string name="info_feedback">يفتح رسالة بريد إلكتروني إلينا وفيها إصدار التطبيق ونظامك وطراز جهازك، فلا يبقى عليك إلا أن تكتب ما حدث. لا يُضاف أي شيء عن خادمك أو حسابك أو موسيقاك.</string>
+    <string name="feedback_copied">لا يوجد تطبيق بريد: نُسخ العنوان والتفاصيل</string>
 </resources>

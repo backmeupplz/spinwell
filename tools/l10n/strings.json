@@ -820,5 +820,26 @@
   "en": "Play or pause",
   "comment": "iPad hardware keyboard: name of the space bar shortcut in the shortcuts list (hold ⌘); plays or pauses the current song",
   "only": "ios"
+ },
+ "action_feedback": {
+  "en": "Feedback",
+  "comment": "Button on Home (icon, its label in the tablet rail / iPad sidebar) that opens an email to the developer"
+ },
+ "action_send_feedback": {
+  "en": "Send feedback",
+  "comment": "Small text link under the Sign in button that opens an email to the developer"
+ },
+ "action_send_feedback_ellipsis": {
+  "en": "Send feedback…",
+  "comment": "Settings > About row that opens an email to the developer"
+ },
+ "info_feedback": {
+  "en": "Opens an email to us with the app version, your system and your device model filled in, so you only write what happened. Nothing about your server, account or music is included.",
+  "comment": "Explanation (i) of Send feedback…",
+  "only": "android"
+ },
+ "feedback_copied": {
+  "en": "No mail app: address and details copied",
+  "comment": "Toast after Send feedback when the device has no mail app: the email address and app details were copied to the clipboard instead"
  }
 }

@@ -203,4 +203,9 @@
     <string name="err_play_short">Impossibile riprodurre questo brano</string>
     <string name="err_play_stream">Il server non ha inviato audio riproducibile da questo dispositivo.</string>
     <string name="err_play_local">Impossibile aprire il file scaricato.</string>
+    <string name="action_feedback">Feedback</string>
+    <string name="action_send_feedback">Invia feedback</string>
+    <string name="action_send_feedback_ellipsis">Invia feedback…</string>
+    <string name="info_feedback">Apre un’email per noi con la versione dell’app, il tuo sistema e il modello del dispositivo già compilati, così scrivi solo cosa è successo. Non include nulla del tuo server, del tuo account o della tua musica.</string>
+    <string name="feedback_copied">Nessuna app di posta: indirizzo e dettagli copiati</string>
 </resources>

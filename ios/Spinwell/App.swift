@@ -26,6 +26,7 @@ struct Root: View {
             if app.signedIn { tabs } else { SignIn() }
         }
         .animation(.smooth, value: app.signedIn)
+        .overlay(alignment: .bottom) { ToastView() }
         .task(id: app.signedIn) {
             guard app.signedIn else { return }
             app.didSignIn()
@@ -44,6 +45,7 @@ struct Root: View {
             Tab("Search", systemImage: "magnifyingglass", value: AppTab.search, role: .search) { Stack { SearchView() } }
         }
         .tabViewStyle(.sidebarAdaptable) // iPad: tab bar on top that opens into a sidebar; iPhone keeps the bottom bar
+        .tabViewSidebarBottomBar { FeedbackButton().accessibilityIdentifier("sidebar-feedback").frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 20).padding(.vertical, 12) } // iPad: Feedback at the sidebar's foot
         .tabBarMinimizeBehavior(.onScrollDown)
         .tabViewBottomAccessory(isEnabled: player.hasSong) { MiniPlayer(ns: ns) { showPlayer = true } }
         .environment(\.zoomNS, ns)
@@ -106,6 +108,8 @@ struct SignIn: View {
                     }.frame(maxWidth: .infinity).padding(.vertical, 16)
                 }
                 .buttonStyle(.glassProminent).disabled(busy)
+                // people get stuck here: one tap to write to us (SPEC "Feedback")
+                Button("Send feedback") { Feedback.send() }.font(.footnote).foregroundStyle(.secondary).frame(minHeight: 44).contentShape(.rect).accessibilityIdentifier("feedback")
                 Spacer()
             }
             .padding(.horizontal, 24).frame(maxWidth: 480)

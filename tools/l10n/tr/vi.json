@@ -194,5 +194,10 @@
 "label_version": "Phiên bản",
 "label_source_code": "Mã nguồn",
 "fmt_free_space": "Còn trống %s trên thiết bị này",
-"a11y_play_pause": "Phát hoặc tạm dừng"
+"a11y_play_pause": "Phát hoặc tạm dừng",
+"action_feedback": "Góp ý",
+"action_send_feedback": "Gửi góp ý",
+"action_send_feedback_ellipsis": "Gửi góp ý…",
+"info_feedback": "Mở một email gửi chúng tôi đã điền sẵn phiên bản ứng dụng, hệ thống và mẫu thiết bị của bạn, nên bạn chỉ cần viết điều đã xảy ra. Không có gì về máy chủ, tài khoản hay nhạc của bạn được đưa vào.",
+"feedback_copied": "Không có ứng dụng thư: đã sao chép địa chỉ và chi tiết"
 }

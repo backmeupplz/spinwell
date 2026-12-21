@@ -203,4 +203,9 @@
     <string name="err_play_short">Impossible de lire ce morceau</string>
     <string name="err_play_stream">Le serveur n\'a pas envoyé d\'audio lisible par cet appareil.</string>
     <string name="err_play_local">Le fichier téléchargé ne peut pas être ouvert.</string>
+    <string name="action_feedback">Avis</string>
+    <string name="action_send_feedback">Envoyer un avis</string>
+    <string name="action_send_feedback_ellipsis">Envoyer un avis…</string>
+    <string name="info_feedback">Ouvre un e-mail à notre intention avec la version de l’app, votre système et le modèle de votre appareil déjà remplis : vous n’avez plus qu’à raconter ce qui s’est passé. Rien sur votre serveur, votre compte ou votre musique n’y figure.</string>
+    <string name="feedback_copied">Aucune app de messagerie : adresse et détails copiés</string>
 </resources>

@@ -1,0 +1,1 @@
+You can now tell us what went wrong or what you'd like with one tap: the new Feedback button on Home, the Send feedback link on the sign-in screen and the row in Settings open an email to us with the app version and your system already filled in. Nothing about your server, account or music is included.

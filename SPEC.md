@@ -121,7 +121,8 @@ whose project layout, cover cache and download design we reuse.
 ## Screens
 
 Bottom navigation with 4 tabs: **Home**, **Library**, **Search**, **Downloads** (a rail or sidebar on a wide window, see
-"Tablets, foldables, iPad"). The mini player floats above the tab bar on every screen. Settings open from a gear on Home.
+"Tablets, foldables, iPad"). The mini player floats above the tab bar on every screen. Settings open from a gear on Home,
+which also has a **Feedback** button (see "Feedback").
 
 - **Sign in:** app name + glyph, fields (a column of at most 480 dp / pt) Server (placeholder `https://music.example.ts.net`), Username, Password
   (masked), Sign in button with progress; clear error text (unreachable / wrong password / not a Subsonic server).
@@ -130,6 +131,7 @@ Bottom navigation with 4 tabs: **Home**, **Library**, **Search**, **Downloads** 
   announce itself, and multicast needs an Apple entitlement). Anything answering with a `subsonic-response` is listed as
   `ip:port` + `Type version`; tapping one fills Server with `http://ip:port`. None found: "No servers found on this network."
   On iOS the first scan raises the Local Network prompt and finds nothing until it's answered; the button stays to try again.
+  A small muted "Send feedback" link sits under the Sign in button (see "Feedback").
 - **Density:** the app is compact, in the way of Apple Music / Spotify lists: list rows 56 dp/pt with 40 dp thumbnails and 16 side
   padding; section titles 20 sp; screen titles 24 sp; body 15 sp; pills and buttons 40 dp tall (touch targets stay 44/48);
   covers 6 (thumbs), 8 (cards), 10-12 (heroes); spacing steps 4/8/12/16/24; empty states are an icon and one sentence.
@@ -208,7 +210,21 @@ Bottom navigation with 4 tabs: **Home**, **Library**, **Search**, **Downloads** 
     ⓘ "Album covers and library pages kept on your phone so screens open instantly and you can browse offline. Clearing it is safe; it fills up again as you browse."
   - Downloads: "1.2 GB · 214 songs" + Remove all (confirm).
     ⓘ "Songs saved for offline listening. Removing them frees the space; you can download them again any time."
-  - About: version, link to source.
+  - About: version, link to source, "Send feedback…" (see "Feedback").
+
+## Feedback
+
+One tap from anywhere people get stuck to an email to the developer, never only behind Settings:
+- **Where:** an icon button (Android: Home's title row, next to the gear; iOS: Home's navigation bar, leading), a "Feedback" item at the
+  foot of the Android rail and the iPad sidebar on wide windows, a "Send feedback" link under Sign in, and a "Send feedback…" row in
+  Settings → About.
+- **The email:** a percent-encoded `mailto:` to `support@borodutch.com` (spaces as `%20`, lines as `%0D%0A`), subject
+  `Spinwell feedback (<Android|iPhone|iPad> <version>)`, body two empty lines to write in, then `--` and
+  `App: Spinwell <platform> <version> (<build>)`, `System: <OS version>`, `Device: <hardware model>` (`Build.MANUFACTURER MODEL`, the
+  `uname` machine id; never the device's own name), `Language: <tag>`. Nothing else: never the server, the user, or anything from the
+  library. The text is English in every language (it's read by the developer) and both apps' unit tests pin the same output.
+- **No mail app** (Android: no `ACTION_SENDTO` handler; iOS: `open` reports failure): the address, subject and details are copied as
+  plain text and a toast says "No mail app: address and details copied"
 
 ## Playback, queue, shuffle
 
@@ -266,7 +282,7 @@ switches layouts while the app runs and keeps the open page, the full player, sc
 **Android.** On a wide window (smallest width 600 dp or more, in either orientation: a tablet or an unfolded foldable; a phone
 turned sideways stays a phone) the phone layouts stay as they are and the screens adapt. The activity handles size, density,
 orientation and keyboard changes itself, so a fold or rotation never recreates it. No orientation lock; resizable and multi-window.
-- **Navigation:** the four tabs move from the bottom bar to an 80 dp rail on the start edge; the mini player sits beside it.
+- **Navigation:** the four tabs move from the bottom bar to an 80 dp rail on the start edge, with Feedback at its foot; the mini player sits beside it.
 - **Lists** (Library tabs, Search, Downloads, Settings, queue and lyrics sheets) sit in a centered column of at most 640 dp
   (720 dp for the Library, 1040 dp in landscape); the Library's album grid goes from 100 dp to 140 dp cells.
 - **Album and playlist pages:** a centered 640 dp column with a larger cover in portrait; from 720 dp wide in landscape
@@ -278,8 +294,8 @@ orientation and keyboard changes itself, so a fold or rotation never recreates i
 
 **iOS** (universal: iPhone in portrait, iPad in every orientation with multitasking, iPhone Duo on both displays). Wide means the
 view's own width is 700 pt or more (iPad, iPhone Duo inner display), measured with geometry, never the idiom or the screen.
-- **Navigation:** the tab view is sidebar-adaptable: a tab bar on top that opens into a sidebar on iPad (iPhone keeps the bottom
-  bar, iPhone Duo the system's column beside the status pill). The mini player stays the tab view's bottom accessory.
+- **Navigation:** the tab view is sidebar-adaptable: a tab bar on top that opens into a sidebar on iPad, with Feedback at its foot
+  (iPhone keeps the bottom bar, iPhone Duo the system's column beside the status pill). The mini player stays the tab view's bottom accessory.
 - **Lists** (Library, Search, Downloads, Settings, Favorites) keep a centered readable column (720 pt, 900 pt for Search,
   1040 pt for the Library) and still scroll edge to edge; the album grid has adaptive columns of 136 pt or more (two on any iPhone).
 - **Album and playlist pages:** the 240 pt cover sits beside a larger title, the artist, meta and the buttons, with the tracks below

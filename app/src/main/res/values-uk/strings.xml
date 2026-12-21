@@ -208,4 +208,9 @@
     <string name="err_play_short">Не вдалося відтворити пісню</string>
     <string name="err_play_stream">Сервер не надіслав аудіо, яке цей пристрій може відтворити.</string>
     <string name="err_play_local">Не вдається відкрити завантажений файл.</string>
+    <string name="action_feedback">Відгук</string>
+    <string name="action_send_feedback">Написати нам</string>
+    <string name="action_send_feedback_ellipsis">Написати нам…</string>
+    <string name="info_feedback">Відкриває лист нам, де вже вказано версію застосунку, вашу систему й модель пристрою, тож лишається написати, що сталося. Нічого про ваш сервер, обліковий запис чи музику туди не потрапляє.</string>
+    <string name="feedback_copied">Немає поштового застосунку: адресу й подробиці скопійовано</string>
 </resources>

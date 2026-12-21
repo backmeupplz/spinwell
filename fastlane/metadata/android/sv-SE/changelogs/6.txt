@@ -1,0 +1,1 @@
+Nu kan du berätta vad som gick fel eller vad du önskar med ett tryck: den nya Feedback-knappen på Hem, länken Skicka feedback vid inloggningen och raden i Inställningar öppnar ett mejl till oss med appversion och system redan ifyllda. Inget om din server, ditt konto eller din musik följer med.

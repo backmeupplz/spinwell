@@ -214,5 +214,10 @@
   "label_version": "Versión",
   "label_source_code": "Código fuente",
   "fmt_free_space": "%s libres en este dispositivo",
-"a11y_play_pause": "Reproducir o pausar"
+"a11y_play_pause": "Reproducir o pausar",
+  "action_feedback": "Comentarios",
+  "action_send_feedback": "Enviar comentarios",
+  "action_send_feedback_ellipsis": "Enviar comentarios…",
+  "info_feedback": "Abre un correo para nosotros con la versión de la app, tu sistema y el modelo de tu dispositivo ya escritos, así que solo cuentas lo que pasó. No incluye nada de tu servidor, tu cuenta ni tu música.",
+  "feedback_copied": "Sin app de correo: dirección y detalles copiados"
 }

@@ -194,5 +194,10 @@
 "label_version": "Version",
 "label_source_code": "Källkod",
 "fmt_free_space": "%s ledigt på den här enheten",
-"a11y_play_pause": "Spela upp eller pausa"
+"a11y_play_pause": "Spela upp eller pausa",
+"action_feedback": "Feedback",
+"action_send_feedback": "Skicka feedback",
+"action_send_feedback_ellipsis": "Skicka feedback…",
+"info_feedback": "Öppnar ett mejl till oss med appversion, system och enhetsmodell redan ifyllda, så du skriver bara vad som hände. Inget om din server, ditt konto eller din musik följer med.",
+"feedback_copied": "Ingen e-postapp: adress och uppgifter kopierade"
 }

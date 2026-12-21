@@ -1,0 +1,1 @@
+Artık neyin ters gittiğini ya da ne istediğini tek dokunuşla bize söyleyebilirsin: Ana sayfadaki yeni Geri bildirim düğmesi, giriş ekranındaki Geri bildirim gönder bağlantısı ve Ayarlar'daki satır, uygulama sürümü ve sistem bilgisi önceden doldurulmuş, bize gönderilecek bir e-posta açar. Sunucun, hesabın veya müziğinle ilgili hiçbir şey eklenmez.

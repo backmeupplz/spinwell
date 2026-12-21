@@ -1,5 +1,6 @@
 package com.borodutch.spinwell
 
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
@@ -63,6 +64,8 @@ fun HomeScreen() {
             item {
                 Row(Modifier.padding(end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                     ScreenTitle(stringResource(R.string.app_name), Modifier.weight(1f))
+                    val ctx = LocalContext.current
+                    IconBtn(Ic.Feedback, stringResource(R.string.action_feedback)) { sendFeedback(ctx) }
                     IconBtn(Ic.Settings, stringResource(R.string.title_settings)) { Nav.push(Route.Settings) }
                 }
             }

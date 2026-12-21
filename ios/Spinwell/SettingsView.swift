@@ -154,6 +154,9 @@ struct SettingsView: View {
                 Link(destination: URL(string: "https://git.borodutch.com/backmeupplz/spinwell")!) {
                     HStack(spacing: 10) { IconTile(symbol: "chevron.left.forwardslash.chevron.right", tint: .purple); Text("Source code"); Spacer(); Image(systemName: "arrow.up.right").font(.footnote).foregroundStyle(.tertiary).flipsForRightToLeftLayoutDirection(true) }
                 }
+                Button { Feedback.send() } label: {
+                    HStack(spacing: 10) { IconTile(symbol: "bubble.left.fill", tint: .blue); Text("Send feedback…"); Spacer() }
+                }.accessibilityIdentifier("settings-feedback")
             }
             Section {
                 Button(role: .destructive) { confirmSignOut = true } label: { Text("Sign out").frame(maxWidth: .infinity) }

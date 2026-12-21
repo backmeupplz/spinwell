@@ -247,7 +247,9 @@ fun SettingsScreen() {
                 }
                 Section(stringResource(R.string.title_about)) {
                     SettingRow(stringResource(R.string.title_about), stringResource(R.string.info_about),
-                        Ic.Info, Pink, sub = "Spinwell $version", divider = false)
+                        Ic.Info, Pink, sub = "Spinwell $version")
+                    SettingRow(stringResource(R.string.action_send_feedback_ellipsis), stringResource(R.string.info_feedback),
+                        Ic.Feedback, Accent, divider = false, onClick = { sendFeedback(ctx) })
                 }
                 Text("git.borodutch.com/backmeupplz/spinwell", color = Muted, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(start = 28.dp, top = 8.dp))
             }

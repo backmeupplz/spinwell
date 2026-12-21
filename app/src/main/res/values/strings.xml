@@ -199,4 +199,9 @@
     <string name="err_play_short">Couldn\'t play this song</string>
     <string name="err_play_stream">The server didn\'t send audio this device can play.</string>
     <string name="err_play_local">The downloaded file can\'t be opened.</string>
+    <string name="action_feedback">Feedback</string>
+    <string name="action_send_feedback">Send feedback</string>
+    <string name="action_send_feedback_ellipsis">Send feedback…</string>
+    <string name="info_feedback">Opens an email to us with the app version, your system and your device model filled in, so you only write what happened. Nothing about your server, account or music is included.</string>
+    <string name="feedback_copied">No mail app: address and details copied</string>
 </resources>

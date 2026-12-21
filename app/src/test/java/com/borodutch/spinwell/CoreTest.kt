@@ -11,6 +11,16 @@ private fun song(n: Int, artist: String, album: String = "al-$artist") = Song(
     "s$n", "Song $n", album, "al-$album", artist, "ar-$artist", artist, n, 1, 180, "al-$album", "mp3", 320, 44100, 0, 1000, "p", 0, false, 2020, "", emptyList())
 
 class CoreTest {
+    @Test fun feedback() {
+        val m = feedbackMail("Android", "1.0.4", "6", "Android 15", "Google Pixel 9", "de-DE")
+        assertEquals("Spinwell feedback (Android 1.0.4)", m.subject)
+        assertEquals("\n\n--\nApp: Spinwell Android 1.0.4 (6)\nSystem: Android 15\nDevice: Google Pixel 9\nLanguage: de-DE\n", m.body)
+        assertEquals("mailto:support@borodutch.com?subject=Spinwell%20feedback%20%28Android%201.0.4%29&body=%0D%0A%0D%0A--%0D%0AApp%3A%20Spinwell%20Android%201.0.4%20%286%29" +
+            "%0D%0ASystem%3A%20Android%2015%0D%0ADevice%3A%20Google%20Pixel%209%0D%0ALanguage%3A%20de-DE%0D%0A", m.url)
+        assertEquals("To: support@borodutch.com\nSubject: Spinwell feedback (Android 1.0.4)\n\nApp: Spinwell Android 1.0.4 (6)\nSystem: Android 15\nDevice: Google Pixel 9\nLanguage: de-DE\n", m.text)
+        assertTrue(feedbackMail("Android", "1", "1", "", "Ünï & co", "").url.endsWith("Device%3A%20%C3%9Cn%C3%AF%20%26%20co%0D%0A"))
+    }
+
     @Test fun authToken() = assertEquals("26719a1196d2a940705a59634eb18eab", authToken("sesame", "c19b2d")) // Subsonic API docs example
 
     @Test fun urls() {

@@ -198,4 +198,9 @@
     <string name="err_play_short">Bu şarkı çalınamadı</string>
     <string name="err_play_stream">Sunucu bu cihazın çalabileceği bir ses göndermedi.</string>
     <string name="err_play_local">İndirilen dosya açılamıyor.</string>
+    <string name="action_feedback">Geri bildirim</string>
+    <string name="action_send_feedback">Geri bildirim gönder</string>
+    <string name="action_send_feedback_ellipsis">Geri bildirim gönder…</string>
+    <string name="info_feedback">Uygulama sürümü, sistem ve cihaz modeli önceden doldurulmuş, bize gönderilecek bir e-posta açar; yalnızca ne olduğunu yazarsın. Sunucun, hesabın veya müziğinle ilgili hiçbir şey eklenmez.</string>
+    <string name="feedback_copied">E-posta uygulaması yok: adres ve ayrıntılar kopyalandı</string>
 </resources>

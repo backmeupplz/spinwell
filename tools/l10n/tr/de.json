@@ -194,5 +194,10 @@
 "label_version": "Version",
 "label_source_code": "Quellcode",
 "fmt_free_space": "%s frei auf diesem Gerät",
-"a11y_play_pause": "Wiedergabe oder Pause"
+"a11y_play_pause": "Wiedergabe oder Pause",
+"action_feedback": "Feedback",
+"action_send_feedback": "Feedback senden",
+"action_send_feedback_ellipsis": "Feedback senden…",
+"info_feedback": "Öffnet eine E-Mail an uns, in der App-Version, System und Gerätemodell schon stehen, sodass du nur noch schreibst, was passiert ist. Nichts über deinen Server, dein Konto oder deine Musik kommt hinein.",
+"feedback_copied": "Keine Mail-App: Adresse und Details kopiert"
 }

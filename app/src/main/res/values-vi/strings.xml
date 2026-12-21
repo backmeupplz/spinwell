@@ -193,4 +193,9 @@
     <string name="err_play_short">Không phát được bài hát này</string>
     <string name="err_play_stream">Máy chủ không gửi âm thanh mà thiết bị này có thể phát.</string>
     <string name="err_play_local">Không thể mở tệp đã tải xuống.</string>
+    <string name="action_feedback">Góp ý</string>
+    <string name="action_send_feedback">Gửi góp ý</string>
+    <string name="action_send_feedback_ellipsis">Gửi góp ý…</string>
+    <string name="info_feedback">Mở một email gửi chúng tôi đã điền sẵn phiên bản ứng dụng, hệ thống và mẫu thiết bị của bạn, nên bạn chỉ cần viết điều đã xảy ra. Không có gì về máy chủ, tài khoản hay nhạc của bạn được đưa vào.</string>
+    <string name="feedback_copied">Không có ứng dụng thư: đã sao chép địa chỉ và chi tiết</string>
 </resources>

@@ -194,5 +194,10 @@
 "label_version": "Versi",
 "label_source_code": "Kode sumber",
 "fmt_free_space": "%s tersisa di perangkat ini",
-"a11y_play_pause": "Putar atau jeda"
+"a11y_play_pause": "Putar atau jeda",
+"action_feedback": "Masukan",
+"action_send_feedback": "Kirim masukan",
+"action_send_feedback_ellipsis": "Kirim masukan…",
+"info_feedback": "Membuka email untuk kami yang sudah berisi versi aplikasi, sistem, dan model perangkatmu, jadi kamu tinggal menulis apa yang terjadi. Tidak ada apa pun tentang server, akun, atau musikmu yang disertakan.",
+"feedback_copied": "Tidak ada aplikasi email: alamat dan detail disalin"
 }

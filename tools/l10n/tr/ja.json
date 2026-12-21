@@ -194,5 +194,10 @@
  "label_version": "バージョン",
  "label_source_code": "ソースコード",
  "fmt_free_space": "このデバイスの空き容量: %s",
-"a11y_play_pause": "再生または一時停止"
+"a11y_play_pause": "再生または一時停止",
+ "action_feedback": "フィードバック",
+ "action_send_feedback": "フィードバックを送信",
+ "action_send_feedback_ellipsis": "フィードバックを送信…",
+ "info_feedback": "アプリのバージョン、システム、デバイスのモデルが入力済みのメールを開くので、何が起きたかを書くだけです。サーバー、アカウント、音楽に関する情報は含まれません。",
+ "feedback_copied": "メールアプリがありません：宛先と詳細をコピーしました"
 }

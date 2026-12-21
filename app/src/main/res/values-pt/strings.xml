@@ -203,4 +203,9 @@
     <string name="err_play_short">Não foi possível tocar esta música</string>
     <string name="err_play_stream">O servidor não enviou um áudio que este dispositivo consiga tocar.</string>
     <string name="err_play_local">Não é possível abrir o arquivo baixado.</string>
+    <string name="action_feedback">Feedback</string>
+    <string name="action_send_feedback">Enviar feedback</string>
+    <string name="action_send_feedback_ellipsis">Enviar feedback…</string>
+    <string name="info_feedback">Abre um e-mail para nós com a versão do app, seu sistema e o modelo do seu aparelho já preenchidos, então você só escreve o que aconteceu. Nada sobre seu servidor, sua conta ou suas músicas é incluído.</string>
+    <string name="feedback_copied">Nenhum app de e-mail: endereço e detalhes copiados</string>
 </resources>

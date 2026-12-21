@@ -193,4 +193,9 @@
     <string name="err_play_short">この曲を再生できませんでした</string>
     <string name="err_play_stream">サーバーから、この端末で再生できる音声が届きませんでした。</string>
     <string name="err_play_local">ダウンロードしたファイルを開けません。</string>
+    <string name="action_feedback">フィードバック</string>
+    <string name="action_send_feedback">フィードバックを送信</string>
+    <string name="action_send_feedback_ellipsis">フィードバックを送信…</string>
+    <string name="info_feedback">アプリのバージョン、システム、デバイスのモデルが入力済みのメールを開くので、何が起きたかを書くだけです。サーバー、アカウント、音楽に関する情報は含まれません。</string>
+    <string name="feedback_copied">メールアプリがありません：宛先と詳細をコピーしました</string>
 </resources>

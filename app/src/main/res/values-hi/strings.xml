@@ -198,4 +198,9 @@
     <string name="err_play_short">यह गाना नहीं चल सका</string>
     <string name="err_play_stream">सर्वर ने ऐसा ऑडियो नहीं भेजा जिसे यह डिवाइस चला सके।</string>
     <string name="err_play_local">डाउनलोड की गई फ़ाइल नहीं खुल सकती।</string>
+    <string name="action_feedback">फ़ीडबैक</string>
+    <string name="action_send_feedback">फ़ीडबैक भेजें</string>
+    <string name="action_send_feedback_ellipsis">फ़ीडबैक भेजें…</string>
+    <string name="info_feedback">हमारे लिए एक ईमेल खोलता है जिसमें ऐप का वर्शन, आपका सिस्टम और डिवाइस मॉडल पहले से भरे होते हैं, ताकि आप सिर्फ़ यह लिखें कि क्या हुआ। आपके सर्वर, अकाउंट या संगीत के बारे में कुछ भी शामिल नहीं होता।</string>
+    <string name="feedback_copied">कोई मेल ऐप नहीं: पता और जानकारी कॉपी की गई</string>
 </resources>

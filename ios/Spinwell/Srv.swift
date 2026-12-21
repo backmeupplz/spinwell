@@ -51,6 +51,9 @@ struct Pending: Codable { var kind: String; var id: String; var at: Double }
 @MainActor @Observable final class Srv {
     var account: Account?
     var signInError: String?
+    /// what `ToastView` shows for a few seconds
+    var toast: String?
+    func flash(_ text: String) { withAnimation(.smooth) { toast = text } }
     /// The server doesn't answer. Flipping it reloads every screen (they key their `.task` on `offline`) and the player's preload.
     var unreachable = false { didSet { if unreachable != oldValue { player.refreshPreload() } } }
     var cellular = false

@@ -193,4 +193,9 @@
     <string name="err_play_short">เล่นเพลงนี้ไม่ได้</string>
     <string name="err_play_stream">เซิร์ฟเวอร์ไม่ได้ส่งเสียงที่อุปกรณ์นี้เล่นได้</string>
     <string name="err_play_local">เปิดไฟล์ที่ดาวน์โหลดไว้ไม่ได้</string>
+    <string name="action_feedback">ความคิดเห็น</string>
+    <string name="action_send_feedback">ส่งความคิดเห็น</string>
+    <string name="action_send_feedback_ellipsis">ส่งความคิดเห็น…</string>
+    <string name="info_feedback">เปิดอีเมลถึงเราโดยกรอกเวอร์ชันแอป ระบบ และรุ่นอุปกรณ์ของคุณไว้ให้แล้ว คุณจึงเขียนแค่ว่าเกิดอะไรขึ้น จะไม่มีข้อมูลเกี่ยวกับเซิร์ฟเวอร์ บัญชี หรือเพลงของคุณ</string>
+    <string name="feedback_copied">ไม่มีแอปอีเมล: คัดลอกที่อยู่และรายละเอียดแล้ว</string>
 </resources>

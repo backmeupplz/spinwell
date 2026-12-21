@@ -1,0 +1,1 @@
+Agora pode dizer-nos o que correu mal ou o que gostaria com um toque: o novo botão Feedback no Início, a ligação Enviar feedback no ecrã de início de sessão e a linha nas Definições abrem um e-mail para nós com a versão da app e o seu sistema já preenchidos. Nada sobre o seu servidor, a sua conta ou a sua música é incluído.

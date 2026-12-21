@@ -194,5 +194,10 @@
 "label_version": "Sürüm",
 "label_source_code": "Kaynak kodu",
 "fmt_free_space": "Bu cihazda %s boş",
-"a11y_play_pause": "Oynat veya duraklat"
+"a11y_play_pause": "Oynat veya duraklat",
+"action_feedback": "Geri bildirim",
+"action_send_feedback": "Geri bildirim gönder",
+"action_send_feedback_ellipsis": "Geri bildirim gönder…",
+"info_feedback": "Uygulama sürümü, sistem ve cihaz modeli önceden doldurulmuş, bize gönderilecek bir e-posta açar; yalnızca ne olduğunu yazarsın. Sunucun, hesabın veya müziğinle ilgili hiçbir şey eklenmez.",
+"feedback_copied": "E-posta uygulaması yok: adres ve ayrıntılar kopyalandı"
 }
